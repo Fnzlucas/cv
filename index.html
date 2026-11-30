@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Uber Dev · Growth Hacker & AI Builder</title>
+<title>Uber Dev · Lucas Fernandez · Dev Full Stack, Growth & IA</title>
+<meta name="description" content="Le portfolio de Lucas Fernandez, Dev Full Stack, Growth Hacker et AI Builder, présenté comme une appli de livraison."/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
@@ -57,7 +58,6 @@ a{text-decoration:none;color:inherit}
 .ob-dots{display:flex;gap:6px;margin-bottom:20px}
 .ob-dot{width:6px;height:6px;border-radius:99px;background:rgba(255,255,255,0.3);transition:all 0.3s}
 .ob-dot.active{background:#fff;width:20px}
-@keyframes splashIn{from{opacity:0}to{opacity:1}}
 
 /* ===== APP ===== */
 #app{opacity:0;transition:opacity 0.5s}
@@ -65,11 +65,7 @@ a{text-decoration:none;color:inherit}
 
 /* ===== HEADER ===== */
 .header{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--line);height:72px;display:flex;align-items:center;gap:20px;padding:0 32px}
-.logo-badge{background:var(--green);border-radius:12px;padding:7px 10px;cursor:pointer;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-start;line-height:1.05;transition:transform 0.15s;gap:0}
-.logo-badge:hover{transform:scale(1.04)}
-.logo-badge b{font-size:17px;font-weight:800;color:#000;letter-spacing:-0.04em;display:block}
 .header-logo{display:flex;align-items:center;gap:3px;font-size:22px;font-weight:800;letter-spacing:-0.03em;cursor:pointer;flex-shrink:0}
-.header-logo .dot{color:var(--green)}
 .header-search{flex:1;max-width:480px;height:46px;background:var(--surface);border-radius:99px;display:flex;align-items:center;gap:10px;padding:0 18px;cursor:pointer;transition:background 0.18s}
 .header-search:hover{background:var(--surface-2)}
 .header-search .ms{font-size:22px;color:var(--muted)}
@@ -78,8 +74,6 @@ a{text-decoration:none;color:inherit}
 .header-link{padding:10px 16px;border-radius:99px;font-size:15px;font-weight:600;color:var(--ink-2);cursor:pointer;background:none;border:none;transition:background 0.18s}
 .header-link:hover{background:var(--surface)}
 .header-link.active{background:var(--ink);color:#fff}
-.header-cta{padding:11px 20px;border-radius:99px;background:var(--ink);color:#fff;font-size:14.5px;font-weight:700;cursor:pointer;border:none;flex-shrink:0;transition:transform 0.15s}
-.header-cta:hover{transform:scale(1.03)}
 .header-cart{padding:11px 20px;border-radius:99px;background:var(--ink);color:#fff;font-size:14px;font-weight:700;cursor:pointer;border:none;flex-shrink:0;display:flex;align-items:center;gap:8px;transition:transform 0.15s,background 0.18s;margin-left:auto}
 .header-cart:hover{transform:scale(1.03);background:#333}
 .header-burger{display:none;background:none;border:none;cursor:pointer;color:var(--ink)}
@@ -91,26 +85,8 @@ a{text-decoration:none;color:inherit}
 .wrap{max-width:1200px;margin:0 auto;padding:0 32px}
 .reveal{opacity:0;transform:translateY(20px);transition:opacity 0.6s cubic-bezier(0.22,1,0.36,1),transform 0.6s cubic-bezier(0.22,1,0.36,1)}
 .reveal.in{opacity:1;transform:translateY(0)}
-
-/* ===== HERO BANNER (Uber Eats style promo) ===== */
-.hero-banner{background:var(--ink);border-radius:var(--radius-xl);margin-top:24px;padding:48px 56px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:40px}
-.hero-banner-bg{position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:340px;height:340px;border-radius:50%;background:var(--green);opacity:0.18;filter:blur(20px)}
-.hero-banner-content{position:relative;z-index:2;max-width:560px}
-.hero-tag{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,0.12);color:#fff;font-size:13px;font-weight:700;padding:7px 14px;border-radius:99px;margin-bottom:20px}
-.hero-tag .pulse{width:7px;height:7px;border-radius:50%;background:var(--green);animation:pulse 1.6s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
-.hero-banner-title{font-size:clamp(32px,5vw,52px);font-weight:800;letter-spacing:-0.035em;line-height:1.04;color:#fff;margin-bottom:18px}
-.hero-banner-title .g{color:var(--green)}
-.hero-banner-sub{font-size:17px;color:rgba(255,255,255,0.7);line-height:1.55;margin-bottom:28px}
-.hero-banner-actions{display:flex;gap:12px;flex-wrap:wrap}
-.btn-green{padding:14px 26px;border-radius:99px;background:var(--green);color:#fff;font-size:15px;font-weight:700;cursor:pointer;border:none;display:inline-flex;align-items:center;gap:8px;transition:all 0.18s}
-.btn-green:hover{background:var(--green-dark);transform:scale(1.02)}
-.btn-white{padding:14px 26px;border-radius:99px;background:#fff;color:var(--ink);font-size:15px;font-weight:700;cursor:pointer;border:none;display:inline-flex;align-items:center;gap:8px;transition:all 0.18s}
-.btn-white:hover{transform:scale(1.02)}
 .btn-dark{padding:14px 26px;border-radius:99px;background:var(--ink);color:#fff;font-size:15px;font-weight:700;cursor:pointer;border:none;display:inline-flex;align-items:center;gap:8px;transition:transform 0.15s}
 .btn-dark:hover{transform:scale(1.02)}
-.btn-ghost{padding:14px 26px;border-radius:99px;background:var(--surface);color:var(--ink);font-size:15px;font-weight:700;cursor:pointer;border:none;display:inline-flex;align-items:center;gap:8px;transition:background 0.18s}
-.btn-ghost:hover{background:var(--surface-2)}
 
 /* ===== CATEGORY CHIPS ===== */
 .cats{display:flex;gap:10px;overflow-x:auto;padding:28px 0 8px;scrollbar-width:none}
@@ -128,15 +104,9 @@ a{text-decoration:none;color:inherit}
 .section{padding:100px 0}
 .section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:48px}
 .section-title{font-size:26px;font-weight:800;letter-spacing:-0.025em}
-.section-link{font-size:15px;font-weight:700;color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:4px}
 
-/* ===== PRODUCT CARDS (restaurant style) ===== */
+/* ===== PRODUCT CARDS ===== */
 .cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-
-/* ===== RAIL HORIZONTAL (style Uber Eats) ===== */
-.rail{display:flex;gap:20px;overflow-x:auto;padding:6px 8px 16px;scroll-snap-type:x proximity;scrollbar-width:none}
-.rail::-webkit-scrollbar{display:none}
-.rail .card{flex:0 0 300px;width:300px;scroll-snap-align:start}
 .card{cursor:pointer;transition:transform 0.2s}
 .card:hover{transform:translateY(-4px)}
 .card:hover .card-img{transform:scale(1.03)}
@@ -155,7 +125,7 @@ a{text-decoration:none;color:inherit}
 .card-tags{display:flex;gap:6px;flex-wrap:wrap}
 .card-tag{font-size:12px;font-weight:600;color:var(--muted-2);background:var(--surface);padding:4px 10px;border-radius:99px}
 
-/* ===== DETAIL VIEW (restaurant page) ===== */
+/* ===== DETAIL VIEW ===== */
 .detail-hero{height:280px;border-radius:0 0 var(--radius-xl) var(--radius-xl);position:relative;overflow:hidden;display:flex;align-items:flex-end;margin-bottom:0}
 .detail-hero-inner{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
 .detail-back{position:absolute;top:24px;left:32px;width:40px;height:40px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:5;box-shadow:0 2px 10px rgba(0,0,0,0.15);border:none}
@@ -175,16 +145,7 @@ a{text-decoration:none;color:inherit}
 .detail-feat .ms{font-size:22px;color:var(--green);flex-shrink:0}
 .detail-feat-t{font-size:16px;font-weight:700;margin-bottom:3px}
 .detail-feat-d{font-size:14px;color:var(--muted);line-height:1.5}
-
-
-/* ===== PHONE MOCKUP ===== */
-.detail-layout{display:grid;grid-template-columns:1fr 280px;gap:40px;align-items:start}
-.phone-mockup{position:sticky;top:96px;display:flex;flex-direction:column;align-items:center;gap:16px;width:100%;overflow:hidden}
-.phone-frame{width:230px;height:498px;border-radius:40px;background:#111;border:7px solid #222;box-shadow:0 0 0 1px #333,0 24px 48px rgba(0,0,0,0.2);overflow:hidden;position:relative;flex-shrink:0;margin:0 auto}
-.phone-frame iframe{width:375px;height:812px;border:none;transform:scale(0.608);transform-origin:top left;pointer-events:all}
-.phone-open-btn{display:inline-flex;align-items:center;gap:7px;padding:9px 18px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;text-decoration:none;transition:all 0.18s}
-.phone-open-btn:hover{background:var(--ink);color:#fff}
-@media(max-width:900px){.detail-layout{grid-template-columns:1fr}.phone-mockup{position:static;order:-1}}
+.detail-actions{display:flex;gap:10px;flex-wrap:wrap}
 
 /* ===== PHONE MOCKUP ===== */
 .detail-layout{display:grid;grid-template-columns:1fr 280px;gap:40px;align-items:start}
@@ -194,31 +155,12 @@ a{text-decoration:none;color:inherit}
 .phone-open-btn{display:inline-flex;align-items:center;gap:7px;padding:9px 18px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;text-decoration:none;transition:all 0.18s}
 .phone-open-btn:hover{background:var(--ink);color:#fff}
 @media(max-width:900px){.detail-layout{grid-template-columns:1fr}.phone-mockup{position:static;order:-1}}
+
 /* ===== STATS ROW ===== */
 .statsrow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:36px 0}
 .statcard{background:var(--surface);border-radius:var(--radius-lg);padding:24px}
 .statcard-v{font-size:36px;font-weight:800;letter-spacing:-0.03em;font-feature-settings:"tnum"}
 .statcard-l{font-size:13px;font-weight:600;color:var(--muted);margin-top:8px}
-
-/* ===== FIT (Unipros) ===== */
-.fit-intro{font-size:16px;color:var(--ink-2);line-height:1.6;max-width:720px;margin-bottom:24px}
-.fit-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}.fit-card-full{grid-column:span 2}
-.fit-card{background:var(--surface);border-radius:var(--radius-xl);padding:20px 24px;transition:transform 0.2s;display:flex;align-items:flex-start;gap:16px}
-.fit-card:hover{transform:translateY(-2px)}
-.fit-ic{width:40px;height:40px;border-radius:10px;background:var(--green-bg);color:var(--green);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
-.fit-ic .ms{font-size:20px}
-.fit-t{font-size:15px;font-weight:800;letter-spacing:-0.01em;margin-bottom:6px}
-.fit-d{font-size:13px;color:var(--muted);line-height:1.55}
-
-/* ===== SECTION NUM & STEPS ===== */
-.section-num{font-size:10.5px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--green);margin-bottom:12px}
-.steps-strip{display:flex;align-items:center;gap:8px;padding:20px 0 8px;overflow-x:auto;scrollbar-width:none}
-.steps-strip::-webkit-scrollbar{display:none}
-.step-pill{display:flex;align-items:center;gap:8px;padding:10px 18px;border-radius:99px;font-size:13px;font-weight:700;white-space:nowrap;background:var(--surface);color:var(--muted-2);flex-shrink:0;cursor:pointer;transition:background 0.18s}
-.step-pill .num{font-size:10px;font-weight:800;letter-spacing:0.06em;color:var(--green)}
-.step-pill.done{background:var(--green);color:#fff}
-.step-pill.done .num{color:#fff}
-.step-arrow{font-size:16px;color:var(--line-2);flex-shrink:0}
 
 /* ===== TIMELINE (about) ===== */
 .tl{display:flex;flex-direction:column;gap:16px}
@@ -232,36 +174,9 @@ a{text-decoration:none;color:inherit}
 .tl-points li{display:flex;gap:11px;font-size:15px;color:var(--ink-2);line-height:1.5}
 .tl-points .ms{font-size:18px;color:var(--green);flex-shrink:0;margin-top:1px}
 .tl-stack{display:flex;gap:7px;flex-wrap:wrap}
-
-/* ===== STACK ===== */
-.stack-grid{display:grid;grid-template-columns:1fr;gap:24px;align-items:start}
-.matrix-card{background:var(--surface);border-radius:var(--radius-xl);padding:36px}
-.matrix-head{text-align:center;margin-bottom:8px}
-.matrix-t{font-size:20px;font-weight:800;letter-spacing:-0.02em}
-.matrix-sub{font-size:12px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);margin-top:6px}
-.radar-wrap{display:flex;justify-content:center;padding:16px 0}
-.tech-group{margin-bottom:48px}
-.tech-group-head{display:flex;align-items:center;gap:10px;margin-bottom:20px}
-.tech-group-head .ms{font-size:20px;color:var(--green)}
-.tech-group-t{font-size:13px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:var(--ink-2)}
-.tech-chips{display:flex;gap:8px;flex-wrap:wrap}
+.focus-fill{height:100%;background:var(--green);border-radius:99px;width:0;transition:width 1.1s cubic-bezier(0.22,1,0.36,1)}
 .chip{padding:12px 20px;border-radius:99px;background:var(--surface);color:var(--ink-2);font-size:13px;font-weight:600;border:1px solid var(--line);transition:all 0.18s;cursor:default}
 .chip:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
-.focus-row{padding:20px 0;border-bottom:1px solid var(--line)}
-.focus-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px}
-.focus-name{font-size:14px;font-weight:700}
-.focus-pct{font-size:13px;font-weight:700;color:var(--green)}
-.focus-bar{height:6px;background:var(--surface-2);border-radius:99px;overflow:hidden}
-.focus-fill{height:100%;background:var(--green);border-radius:99px;width:0;transition:width 1.1s cubic-bezier(0.22,1,0.36,1)}
-
-/* ===== SKILL GRID ===== */
-.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:8px 0 4px}
-.skill-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;cursor:pointer;border-radius:16px;padding:22px 8px 16px;transition:transform 0.18s,box-shadow 0.18s;-webkit-tap-highlight-color:transparent;position:relative;overflow:hidden}
-.skill-tile::after{content:'';position:absolute;inset:0;background:rgba(255,255,255,0);transition:background 0.18s;border-radius:16px}
-.skill-tile:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,0.25)}
-.skill-tile:hover::after{background:rgba(255,255,255,0.05)}
-.skill-tile .ms{font-size:36px;color:rgba(255,255,255,0.92);position:relative;z-index:1}
-.skill-lbl{font-size:11.5px;font-weight:700;color:rgba(255,255,255,0.88);text-align:center;line-height:1.2;position:relative;z-index:1}
 
 /* ===== SKILL MODAL (bottom sheet) ===== */
 .modal-overlay{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,0.45);opacity:0;pointer-events:none;transition:opacity 0.3s}
@@ -271,7 +186,6 @@ a{text-decoration:none;color:inherit}
 .sheet-handle{width:36px;height:4px;background:var(--line-2);border-radius:99px;margin:14px auto 22px}
 .sheet-head{display:flex;align-items:center;gap:16px;margin-bottom:8px}
 .sheet-ic{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.sheet-ic .ms{font-size:28px;color:#fff}
 .sheet-title{font-size:24px;font-weight:800;letter-spacing:-0.025em}
 .sheet-meta{font-size:13px;font-weight:600;color:var(--muted);margin-bottom:14px;padding-left:1px}
 .sheet-bar{height:6px;background:var(--surface-2);border-radius:99px;overflow:hidden;margin-bottom:24px}
@@ -281,49 +195,13 @@ a{text-decoration:none;color:inherit}
 .sheet-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .sheet-proof{background:var(--surface);border-radius:var(--radius-lg);padding:18px;font-size:14px;color:var(--ink-2);line-height:1.6;border-left:3px solid var(--green)}
 
-
-
 .fab-cv{position:fixed;bottom:88px;right:20px;z-index:150;display:none;align-items:center;gap:8px;background:var(--ink);color:#fff;padding:12px 18px;border-radius:99px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 4px 20px rgba(0,0,0,0.18);transition:transform 0.2s,box-shadow 0.2s;border:none;font-family:inherit}
 .fab-cv.visible{display:flex}
 .fab-cv:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 8px 28px rgba(0,0,0,0.22)}
 .fab-cv .ms{font-size:18px;color:var(--green)}
 @media(min-width:901px){.fab-cv{bottom:28px;right:28px}}
 
-/* ===== CV TIMELINE ===== */
-.cv-strip{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;margin-bottom:14px;background:var(--bg)}
-.cv-strip-item{display:flex;align-items:center;gap:10px;padding:16px 20px;flex:1;min-width:140px;border-right:1px solid var(--line)}
-.cv-strip-item:last-child{border-right:none}
-.cv-strip-ic{width:34px;height:34px;border-radius:8px;background:var(--surface-2);display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.cv-strip-ic .ms{font-size:18px;color:var(--muted)}
-.cv-info-l{font-size:10px;font-weight:700;letter-spacing:0.07em;text-transform:uppercase;color:var(--muted-2);margin-bottom:2px}
-.cv-info-v{font-size:13px;font-weight:600;color:var(--ink);line-height:1.3}
-.cv-bottom-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:40px}
-.cv-bottom-card{flex:1;min-width:200px;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius-lg);padding:14px 18px}
-.cv-pill-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
-.cv-pill{display:flex;align-items:center;gap:5px;padding:5px 12px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:12px;font-weight:600;color:var(--ink-2)}
-.cv-pill .lvl{font-size:11px;font-weight:400;color:var(--muted)}
-@media(max-width:700px){.cv-strip-item{min-width:calc(50% - 1px);border-bottom:1px solid var(--line)}.cv-strip-item:nth-child(2){border-right:none}.cv-strip-item:nth-child(3){border-bottom:none}.cv-strip-item:last-child{border-bottom:none}}
-.cv-hero{padding:72px 0 48px}
-.cv-hero-t{font-size:clamp(28px,5vw,42px);font-weight:800;letter-spacing:-0.03em;margin-bottom:8px}
-.cv-hero-s{font-size:16px;color:var(--muted);line-height:1.5}
-.cv-timeline{position:relative;padding:8px 0 40px;max-width:860px;margin:0 auto}
-.cv-timeline::before{content:'';position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--line);transform:translateX(-50%);z-index:0}
-.cv-entry{position:relative;margin-bottom:72px;display:flex;align-items:flex-start}
-.cv-entry.l{padding-right:calc(50% + 28px);flex-direction:row}
-.cv-entry.r{padding-left:calc(50% + 28px);flex-direction:row}
-.cv-dot{position:absolute;left:50%;transform:translateX(-50%);top:18px;background:var(--green);color:#fff;font-size:10px;font-weight:800;padding:5px 10px;border-radius:99px;white-space:nowrap;z-index:2;letter-spacing:0.03em;border:2px solid var(--bg)}
-.cv-card{background:var(--surface);border-radius:var(--radius-xl);padding:24px 28px;width:100%;transition:transform 0.2s,box-shadow 0.2s;animation:viewIn 0.5s ease both}
-.cv-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,0.08)}
-.cv-period{font-size:10.5px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--green);margin-bottom:8px}
-.cv-role{font-size:18px;font-weight:800;letter-spacing:-0.02em;margin-bottom:3px}
-.cv-org{font-size:14px;font-weight:600;color:var(--muted);margin-bottom:12px}
-.cv-desc{font-size:14px;color:var(--ink-2);line-height:1.65;margin-bottom:12px}
-.cv-tags{display:flex;gap:6px;flex-wrap:wrap}
-@media(max-width:700px){
-  .cv-timeline::before{left:18px;transform:none}
-  .cv-entry.l,.cv-entry.r{padding-left:44px;padding-right:0}
-  .cv-dot{left:9px}
-}
+/* ===== BOOKING ===== */
 .booking-overlay{position:fixed;inset:0;z-index:300;background:rgba(0,0,0,0.5);opacity:0;pointer-events:none;transition:opacity 0.3s}
 .booking-overlay.open{opacity:1;pointer-events:all}
 .booking-sheet{position:fixed;bottom:0;left:0;right:0;z-index:301;background:#fff;border-radius:20px 20px 0 0;padding:0 24px 56px;transform:translateY(100%);transition:transform 0.38s cubic-bezier(0.22,1,0.36,1);max-height:86vh;overflow-y:auto}
@@ -351,26 +229,12 @@ a{text-decoration:none;color:inherit}
 .b-success-slot{font-size:15px;font-weight:700;color:var(--green);margin-bottom:16px}
 .b-success-note{font-size:14px;color:var(--muted);line-height:1.65}
 
-/* ===== CONTACT ===== */
-.contact-hero{padding:60px 0 40px;text-align:center}
-.contact-t{font-size:clamp(34px,6vw,60px);font-weight:800;letter-spacing:-0.035em;line-height:1.03;margin-bottom:18px}
-.contact-t .g{color:var(--green)}
-.contact-sub{font-size:18px;color:var(--muted);max-width:460px;margin:0 auto 36px;line-height:1.6}
-.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:680px;margin:0 auto}
-.contact-card{background:var(--surface);border-radius:var(--radius-xl);padding:28px;text-align:left;cursor:pointer;transition:transform 0.2s;display:block}
-.contact-card:hover{transform:translateY(-3px)}
-.contact-card-ic{width:46px;height:46px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
-.contact-card-l{font-size:12px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
-.contact-card-v{font-size:17px;font-weight:700;letter-spacing:-0.01em}
-
 /* ===== FOOTER ===== */
 .footer{border-top:1px solid var(--line);padding:40px 0 60px;margin-top:20px}
 .footer-grid{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px}
 .footer-brand{font-size:22px;font-weight:800;letter-spacing:-0.03em}
-.footer-brand .dot{color:var(--green)}
 .footer-tag{font-size:14px;color:var(--muted);margin-top:6px}
 .footer-meta{font-size:12px;color:var(--muted-2);font-weight:600}
-
 
 /* ===== HAMBURGER MENU ===== */
 .ham-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:200;opacity:0;pointer-events:none;transition:opacity 0.3s}
@@ -399,19 +263,53 @@ a{text-decoration:none;color:inherit}
 
 @media(max-width:900px){
   .wrap{padding:0 18px}.header{padding:0 18px;gap:12px}
-  .header-search{display:none}.header-nav{display:none}.header-cta{display:none}.header-burger{display:flex}
+  .header-search{display:none}.header-nav{display:none}.header-burger{display:flex}
   .tabbar{display:flex}.view{padding-bottom:80px}
   .cards-grid{grid-template-columns:1fr}
   .statsrow{grid-template-columns:repeat(2,1fr)}
   .detail-stats{grid-template-columns:1fr}
-  .stack-grid{grid-template-columns:1fr}
-  .contact-grid{grid-template-columns:1fr}
-  .fit-grid{grid-template-columns:1fr}
-  .rail .card{flex:0 0 80vw;width:80vw;max-width:320px}
-  .hero-banner{padding:32px 24px;flex-direction:column;align-items:flex-start}
   .tl-top{flex-direction:column;align-items:flex-start}
 }
 @media(min-width:901px) and (max-width:1100px){.cards-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* =====================================================
+   GLASSMORPHISME
+   ===================================================== */
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(38% 30% at 12% 8%,rgba(6,193,103,.16),transparent 70%),
+    radial-gradient(34% 28% at 92% 22%,rgba(6,193,103,.10),transparent 70%),
+    radial-gradient(40% 34% at 70% 92%,rgba(0,0,0,.06),transparent 70%),
+    radial-gradient(30% 26% at 6% 70%,rgba(59,130,246,.07),transparent 70%);
+  animation:blobs 24s ease-in-out infinite alternate}
+@keyframes blobs{to{transform:translate3d(3%,-2%,0) scale(1.06)}}
+body{background:#fbfbfb}
+.glass,.header,.home-top,.tabbar,.statcard,.detail-stat,.tl-item,.g-card{
+  background:rgba(255,255,255,.58)!important;
+  -webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);
+  border:1px solid rgba(255,255,255,.75);
+  box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 8px 30px rgba(0,0,0,.05)}
+.header,.home-top{border-width:0 0 1px;border-bottom-color:rgba(0,0,0,.06);box-shadow:none}
+.tabbar{border-width:1px 0 0;border-top-color:rgba(0,0,0,.06);box-shadow:0 -8px 30px rgba(0,0,0,.05)}
+.statcard,.detail-stat,.g-card{border-radius:16px}
+.card-badge,.card-fav,.detail-back,.g-pill{
+  background:rgba(255,255,255,.62)!important;-webkit-backdrop-filter:saturate(180%) blur(12px);backdrop-filter:saturate(180%) blur(12px);
+  border:1px solid rgba(255,255,255,.7);box-shadow:0 4px 14px rgba(0,0,0,.10)}
+.card-promo{background:rgba(6,193,103,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.35)}
+.skill-sheet,.booking-sheet,.ham-panel{
+  background:rgba(255,255,255,.78);-webkit-backdrop-filter:saturate(180%) blur(26px);backdrop-filter:saturate(180%) blur(26px);
+  border-top:1px solid rgba(255,255,255,.8)}
+.modal-overlay,.booking-overlay,.ham-overlay{background:rgba(0,0,0,.28);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.fab-cv{background:rgba(10,10,10,.68);-webkit-backdrop-filter:saturate(160%) blur(16px);backdrop-filter:saturate(160%) blur(16px);border:1px solid rgba(255,255,255,.14)}
+.ob-cta-ghost{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.18)}
+.ob-slide-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(45% 40% at 80% 25%,rgba(6,193,103,.35),transparent 70%),radial-gradient(35% 30% at 15% 40%,rgba(255,255,255,.08),transparent 70%)}
+.cand-banner{position:relative;overflow:hidden}
+.cand-banner .glass-in{background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.28);border-radius:14px;padding:18px}
+.dark-glass{background:rgba(12,12,12,.82)!important;-webkit-backdrop-filter:saturate(160%) blur(18px);backdrop-filter:saturate(160%) blur(18px);border:1px solid rgba(255,255,255,.08)}
+.share-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 0}
+@media(prefers-reduced-motion:reduce){body::before{animation:none}}
+.home-top{top:72px!important;z-index:99!important}
+@media(max-width:900px){.header-cart .cart-label{display:none}.header-cart{padding:11px 14px}}
 </style>
 </head>
 <body>
@@ -426,7 +324,7 @@ a{text-decoration:none;color:inherit}
     <div class="ob-slide-content">
       <div class="ob-dots"><div class="ob-dot active"></div><div class="ob-dot"></div><div class="ob-dot"></div><div class="ob-dot"></div></div>
       <div class="ob-big-title">Bienvenue chez<br><span class="g">Uber Dev.</span></div>
-      <div class="ob-big-sub">Le restaurant privatisé pour Unipros. Des produits Full Stack & IA livrés chauds.</div>
+      <div class="ob-big-sub" data-co="welcome">Une table rien que pour vous. Des produits Full Stack &amp; IA livrés chauds.</div>
       <button class="ob-cta" onclick="obNext(2)">Démarrer</button>
     </div>
   </div>
@@ -439,7 +337,7 @@ a{text-decoration:none;color:inherit}
       <div class="ob-dots"><div class="ob-dot"></div><div class="ob-dot active"></div><div class="ob-dot"></div><div class="ob-dot"></div></div>
       <div class="ob-label">Au menu aujourd'hui</div>
       <div class="ob-big-title">Ce qu'on <span class="g">sert.</span></div>
-      <div class="ob-big-sub">6 projets live, une stack tech complète, et un CV avec créneaux d'entretien intégrés.</div>
+      <div class="ob-big-sub">7 projets réels, une stack tech complète, et un CV avec créneaux d'entretien intégrés.</div>
       <button class="ob-cta" onclick="obNext(3)">Continuer</button>
     </div>
   </div>
@@ -451,7 +349,7 @@ a{text-decoration:none;color:inherit}
     <div class="ob-slide-content">
       <div class="ob-dots"><div class="ob-dot"></div><div class="ob-dot"></div><div class="ob-dot active"></div><div class="ob-dot"></div></div>
       <div class="ob-label">La spécialité du chef</div>
-      <div class="ob-big-title">Pourquoi <span class="g">Unipros.</span></div>
+      <div class="ob-big-title" data-co="why">Pourquoi <span class="g">moi.</span></div>
       <div class="ob-big-sub">J'ai fait le tour de l'entrepreneuriat. Ce que je cherche maintenant, c'est une équipe, des challenges, et la durée.</div>
       <button class="ob-cta" onclick="obNext(4)">La suite</button>
     </div>
@@ -495,24 +393,23 @@ a{text-decoration:none;color:inherit}
 
 <!-- ============ HOME ============ -->
 <section class="view active" id="view-home">
-  <!-- HEADER UBER EATS STYLE -->
-  <div style="position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--line);padding:10px 16px;display:flex;align-items:center;justify-content:space-between">
+  <div class="home-top" style="position:sticky;top:0;z-index:100;padding:10px 16px;display:flex;align-items:center;justify-content:space-between">
     <div>
       <div style="display:flex;align-items:center;gap:3px;cursor:pointer">
         <span style="font-size:12px;font-weight:600;color:var(--muted)">Livrer à</span>
         <span class="ms" style="font-size:14px;color:var(--muted)">expand_more</span>
       </div>
-      <div style="font-size:16px;font-weight:800;letter-spacing:-0.01em">Villeneuve-lès-Avignon</div>
+      <div style="font-size:16px;font-weight:800;letter-spacing:-0.01em" data-co="deliver">Villeneuve-lès-Avignon</div>
     </div>
     <div style="display:flex;gap:8px">
-      <button style="width:40px;height:40px;border-radius:50%;background:none;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center" onclick="document.querySelector('.header-search') && document.querySelector('.header-search').focus()"><span class="ms" style="font-size:22px">search</span></button>
+      <button style="width:40px;height:40px;border-radius:50%;background:none;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center" onclick="go('work')"><span class="ms" style="font-size:22px">search</span></button>
       <button style="width:40px;height:40px;border-radius:50%;background:none;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center" onclick="openHam()"><span class="ms" style="font-size:22px">tune</span></button>
     </div>
   </div>
 
   <!-- SEARCH BAR -->
   <div style="padding:12px 16px 0">
-    <div style="display:flex;align-items:center;gap:10px;background:var(--surface);border-radius:99px;padding:12px 18px;cursor:pointer" onclick="go('work')">
+    <div class="glass" style="display:flex;align-items:center;gap:10px;border-radius:99px;padding:12px 18px;cursor:pointer" onclick="go('work')">
       <span class="ms" style="font-size:20px;color:var(--muted)">search</span>
       <span style="font-size:14px;color:var(--muted);font-weight:500">Rechercher un projet, une compétence...</span>
     </div>
@@ -524,35 +421,40 @@ a{text-decoration:none;color:inherit}
       <div style="width:52px;height:52px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:24px;color:#fff">restaurant_menu</span></div>
       <span style="font-size:12px;font-weight:700;color:var(--ink)">Tout</span>
     </div>
-    <div style="display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;min-width:72px" onclick="go('work');filterWork('saas',document.querySelector('[data-filter=saas]'))">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--surface-2);display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:24px">dns</span></div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;min-width:72px" onclick="goFilter('web')">
+      <div class="glass" style="width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:24px">language</span></div>
+      <span style="font-size:12px;font-weight:600;color:var(--muted)">Sites web</span>
+    </div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;min-width:72px" onclick="goFilter('saas')">
+      <div class="glass" style="width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:24px">dns</span></div>
       <span style="font-size:12px;font-weight:600;color:var(--muted)">SaaS</span>
     </div>
-    <div style="display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;min-width:72px" onclick="go('work')">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--surface-2);display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:24px">storefront</span></div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;min-width:72px" onclick="goFilter('marketplace')">
+      <div class="glass" style="width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:24px">storefront</span></div>
       <span style="font-size:12px;font-weight:600;color:var(--muted)">Marketplace</span>
     </div>
-    <div style="display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;min-width:72px" onclick="go('work')">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--surface-2);display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:24px">smartphone</span></div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;min-width:72px" onclick="goFilter('mobile')">
+      <div class="glass" style="width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:24px">smartphone</span></div>
       <span style="font-size:12px;font-weight:600;color:var(--muted)">Mobile</span>
     </div>
-    <div style="display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;min-width:72px" onclick="go('work')">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--surface-2);display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:24px">location_city</span></div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;min-width:72px" onclick="goFilter('civic')">
+      <div class="glass" style="width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:24px">location_city</span></div>
       <span style="font-size:12px;font-weight:600;color:var(--muted)">Civic Tech</span>
     </div>
   </div>
 
   <!-- BANNIERE CANDIDAT -->
   <div style="padding:16px 16px 0">
-    <div style="background:var(--green);border-radius:12px;padding:24px 20px;position:relative;overflow:hidden;cursor:pointer" onclick="go('cv')">
-      <div style="position:absolute;right:-20px;top:-20px;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,0.12)"></div>
+    <div class="cand-banner" style="background:var(--green);border-radius:16px;padding:20px;cursor:pointer" onclick="go('cv')">
+      <div style="position:absolute;right:-30px;top:-30px;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,0.18)"></div>
+      <div style="position:absolute;left:40%;bottom:-60px;width:180px;height:180px;border-radius:50%;background:rgba(0,0,0,0.12)"></div>
       <div style="position:absolute;right:20px;top:50%;transform:translateY(-50%);opacity:0.15">
         <span class="ms" style="font-size:80px;color:#fff">badge</span>
       </div>
-      <div style="position:relative;z-index:1">
-        <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:rgba(255,255,255,0.75);margin-bottom:8px">Candidature ouverte</div>
-        <div style="font-size:20px;font-weight:800;color:#fff;line-height:1.2;margin-bottom:8px">Dev Full Stack<br>Growth & IA</div>
-        <div style="font-size:13px;color:rgba(255,255,255,0.8);margin-bottom:16px">Disponible rapidement · Villeneuve-lès-Avignon</div>
+      <div class="glass-in" style="position:relative;z-index:1;max-width:420px">
+        <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:rgba(255,255,255,0.8);margin-bottom:8px">Candidature ouverte</div>
+        <div style="font-size:20px;font-weight:800;color:#fff;line-height:1.2;margin-bottom:8px">Dev Full Stack<br>Growth &amp; IA</div>
+        <div style="font-size:13px;color:rgba(255,255,255,0.85);margin-bottom:16px">Disponible rapidement · Villeneuve-lès-Avignon</div>
         <button style="background:#000;color:#fff;padding:10px 20px;border-radius:99px;border:none;font-size:13px;font-weight:800;cursor:pointer;font-family:inherit">Voir mon CV</button>
       </div>
     </div>
@@ -562,7 +464,7 @@ a{text-decoration:none;color:inherit}
   <div style="padding:0 16px">
     <div class="statsrow">
       <div class="statcard"><div class="statcard-v" data-count="5" data-suffix="+">0</div><div class="statcard-l">Ans d'expérience</div></div>
-      <div class="statcard"><div class="statcard-v" data-count="6">0</div><div class="statcard-l">Plats au catalogue</div></div>
+      <div class="statcard"><div class="statcard-v" data-count="7">0</div><div class="statcard-l">Plats au catalogue</div></div>
       <div class="statcard"><div class="statcard-v" data-count="100" data-suffix="%">0</div><div class="statcard-l">Cuisinés en solo</div></div>
       <div class="statcard"><div class="statcard-v" style="font-size:28px" data-count="1" data-suffix="M€">0</div><div class="statcard-l">CA généré en full SEO</div></div>
     </div>
@@ -570,16 +472,16 @@ a{text-decoration:none;color:inherit}
 
   <!-- CE QUE J'APPORTE -->
   <div style="padding:24px 16px 8px">
-    <div style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--green);margin-bottom:6px">01 · Pourquoi je corresponds à cette offre</div>
-    <div style="font-size:24px;font-weight:800;letter-spacing:-0.025em;margin-bottom:20px">Ce que j'apporte chez Unipros</div>
+    <div style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--green);margin-bottom:6px">01 · Ce que je sais faire</div>
+    <div style="font-size:24px;font-weight:800;letter-spacing:-0.025em;margin-bottom:20px" data-co="bring">Ce que j'apporte à votre équipe</div>
     <div style="display:flex;flex-direction:column">
       <div style="display:flex;align-items:flex-start;gap:14px;padding:20px 0;border-bottom:1px solid var(--line)">
         <div style="width:36px;height:36px;border-radius:8px;background:var(--green-bg);display:flex;align-items:center;justify-content:center;flex-shrink:0"><span class="ms" style="font-size:18px;color:var(--green)">science</span></div>
-        <div><div style="font-size:14px;font-weight:800;margin-bottom:3px">Expérimentation & conversion</div><div style="font-size:13px;color:var(--muted);line-height:1.5">A/B tests, funnels, acquisition data-driven. Méthodologie ICE, cold email automatisé. Orienté résultat.</div></div>
+        <div><div style="font-size:14px;font-weight:800;margin-bottom:3px">Expérimentation &amp; conversion</div><div style="font-size:13px;color:var(--muted);line-height:1.5">A/B tests, funnels, acquisition data-driven. Méthodologie ICE, cold email automatisé. Orienté résultat.</div></div>
       </div>
       <div style="display:flex;align-items:flex-start;gap:14px;padding:20px 0;border-bottom:1px solid var(--line)">
         <div style="width:36px;height:36px;border-radius:8px;background:var(--green-bg);display:flex;align-items:center;justify-content:center;flex-shrink:0"><span class="ms" style="font-size:18px;color:var(--green)">account_tree</span></div>
-        <div><div style="font-size:14px;font-weight:800;margin-bottom:3px">Scraping & automatisation avancée</div><div style="font-size:13px;color:var(--muted);line-height:1.5">J'ai conçu Huntlist — scraping et prospection outbound automatisée de A à Z, séquences IA. Maîtrise technique et légale du sujet.</div></div>
+        <div><div style="font-size:14px;font-weight:800;margin-bottom:3px">Scraping &amp; automatisation avancée</div><div style="font-size:13px;color:var(--muted);line-height:1.5">J'ai conçu Huntlist — scraping et prospection outbound automatisée de A à Z, séquences IA. Maîtrise technique et légale du sujet.</div></div>
       </div>
       <div style="display:flex;align-items:flex-start;gap:14px;padding:20px 0;border-bottom:1px solid var(--line)">
         <div style="width:36px;height:36px;border-radius:8px;background:var(--green-bg);display:flex;align-items:center;justify-content:center;flex-shrink:0"><span class="ms" style="font-size:18px;color:var(--green)">neurology</span></div>
@@ -589,25 +491,15 @@ a{text-decoration:none;color:inherit}
         <div style="width:36px;height:36px;border-radius:8px;background:var(--green-bg);display:flex;align-items:center;justify-content:center;flex-shrink:0"><span class="ms" style="font-size:18px;color:var(--green)">hub</span></div>
         <div><div style="font-size:14px;font-weight:800;margin-bottom:3px">Canaux non conventionnels</div><div style="font-size:13px;color:var(--muted);line-height:1.5">Hijacking d'audience, campagnes outbound ultra-ciblées. J'industrialise ce qui fonctionne et abandonne vite ce qui ne marche pas.</div></div>
       </div>
-      <div style="display:flex;align-items:center;gap:14px;padding:20px;background:var(--ink);border-radius:12px;margin-top:12px">
+      <div class="dark-glass" style="display:flex;align-items:center;gap:14px;padding:20px;border-radius:14px;margin-top:12px">
         <div style="width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;flex-shrink:0"><span class="ms" style="font-size:18px;color:#fff">bolt</span></div>
-        <div><div style="font-size:14px;font-weight:800;color:#fff;margin-bottom:3px">Growth Hacker ou AI Builder — ou les deux.</div><div style="font-size:13px;color:rgba(255,255,255,0.65);line-height:1.5">Je peux couvrir l'un, l'autre, ou les deux en parallèle. Venant de l'entrepreneuriat, les grosses journées sont une habitude, pas un effort.</div></div>
+        <div><div style="font-size:14px;font-weight:800;color:#fff;margin-bottom:3px">Growth, AI Builder ou Dev Full Stack — ou tout à la fois.</div><div style="font-size:13px;color:rgba(255,255,255,0.65);line-height:1.5">Je peux couvrir un rôle, ou plusieurs en parallèle. Venant de l'entrepreneuriat, les grosses journées sont une habitude, pas un effort.</div></div>
       </div>
     </div>
   </div>
 
-
-  <!-- SECTION SELECTION DU CHEF -->
-  <div style="padding:24px 0 0">
-    <div style="display:flex;align-items:center;justify-content:space-between;padding:0 16px;margin-bottom:12px">
-      <div style="font-size:18px;font-weight:800;letter-spacing:-0.02em">Sélection du Chef</div>
-      <span class="ms" style="cursor:pointer" onclick="go('work')">arrow_forward</span>
-    </div>
-    <div style="display:flex;gap:12px;overflow-x:auto;padding:0 16px 16px;scrollbar-width:none" id="homeCardsNew"></div>
-  </div>
-
   <!-- SECTION NOUVEAUTES -->
-  <div style="padding:8px 0 24px">
+  <div style="padding:24px 0 0">
     <div style="display:flex;align-items:center;justify-content:space-between;padding:0 16px;margin-bottom:12px">
       <div style="font-size:18px;font-weight:800;letter-spacing:-0.02em">Nouveautés</div>
       <span class="ms" style="cursor:pointer" onclick="go('work')">arrow_forward</span>
@@ -615,9 +507,18 @@ a{text-decoration:none;color:inherit}
     <div style="display:flex;flex-direction:column;gap:0;padding:0 16px" id="homeListNew"></div>
   </div>
 
+  <!-- SECTION SELECTION DU CHEF -->
+  <div style="padding:24px 0 24px">
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:0 16px;margin-bottom:12px">
+      <div style="font-size:18px;font-weight:800;letter-spacing:-0.02em">Sélection du Chef</div>
+      <span class="ms" style="cursor:pointer" onclick="go('work')">arrow_forward</span>
+    </div>
+    <div style="display:flex;gap:12px;overflow-x:auto;padding:0 16px 16px;scrollbar-width:none" id="homeCardsNew"></div>
+  </div>
+
   <div class="wrap"><div class="footer"><div class="footer-grid">
-    <div><div class="footer-brand" style="flex-direction:column;gap:0;align-items:flex-start"><span style="font-size:22px;font-weight:800;color:var(--green);letter-spacing:-0.04em;line-height:1;display:block">Uber</span><span style="font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-0.04em;line-height:1;display:block">Dev</span></div><div class="footer-tag">Des produits livrés chauds, prêts à scaler.</div></div>
-    <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><div style="font-size:9px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--green)">Page éphémère · Créée pour Unipros</div><div class="footer-meta">© 2026 · VILLENEUVE-LÈS-AVIGNON · FR</div></div>
+    <div><div class="footer-brand"><span style="font-size:22px;font-weight:800;color:var(--green);letter-spacing:-0.04em;line-height:1;display:block">Uber</span><span style="font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-0.04em;line-height:1;display:block">Dev</span></div><div class="footer-tag">Des produits livrés chauds, prêts à scaler.</div></div>
+    <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><div style="font-size:9px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--green)" data-co="tag">Portfolio · Lucas Fernandez</div><div class="footer-meta">© 2026 · VILLENEUVE-LÈS-AVIGNON · FR</div></div>
   </div></div></div>
 </section>
 
@@ -625,9 +526,10 @@ a{text-decoration:none;color:inherit}
 <section class="view" id="view-work">
   <div class="wrap">
     <div style="padding:16px 0 0;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);margin-bottom:8px"><button onclick="go('home')" style="background:none;border:none;cursor:pointer;padding:4px;display:flex;align-items:center"><span class="ms" style="font-size:22px">arrow_back</span></button><span style="font-size:16px;font-weight:800">Mes plats</span></div>
-    <div class="section" style="padding-bottom:8px">
+    <div class="section" style="padding-bottom:8px;padding-top:0">
       <div class="cats reveal" style="padding-top:24px">
         <div class="cat active" data-filter="all" onclick="filterWork('all',this)"><div class="cat-ic"><span class="ms">restaurant_menu</span></div><div class="cat-lbl">Tout</div></div>
+        <div class="cat" data-filter="web" onclick="filterWork('web',this)"><div class="cat-ic"><span class="ms">language</span></div><div class="cat-lbl">Sites web</div></div>
         <div class="cat" data-filter="saas" onclick="filterWork('saas',this)"><div class="cat-ic"><span class="ms">dns</span></div><div class="cat-lbl">SaaS</div></div>
         <div class="cat" data-filter="marketplace" onclick="filterWork('marketplace',this)"><div class="cat-ic"><span class="ms">storefront</span></div><div class="cat-lbl">Marketplace</div></div>
         <div class="cat" data-filter="mobile" onclick="filterWork('mobile',this)"><div class="cat-ic"><span class="ms">smartphone</span></div><div class="cat-lbl">Mobile</div></div>
@@ -640,8 +542,8 @@ a{text-decoration:none;color:inherit}
     </div>
   </div>
   <div class="wrap"><div class="footer"><div class="footer-grid">
-    <div><div class="footer-brand" style="flex-direction:column;gap:0;align-items:flex-start"><span style="font-size:22px;font-weight:800;color:var(--green);letter-spacing:-0.04em;line-height:1;display:block">Uber</span><span style="font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-0.04em;line-height:1;display:block">Dev</span></div><div class="footer-tag">6 produits, conçus et codés en solo.</div></div>
-    <div class="footer-meta">© 2026 · 6 PRODUITS · 3 SOCIÉTÉS</div>
+    <div><div class="footer-brand"><span style="font-size:22px;font-weight:800;color:var(--green);letter-spacing:-0.04em;line-height:1;display:block">Uber</span><span style="font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-0.04em;line-height:1;display:block">Dev</span></div><div class="footer-tag">7 produits, conçus et codés en solo.</div></div>
+    <div class="footer-meta">© 2026 · 7 PRODUITS · 3 SOCIÉTÉS</div>
   </div></div></div>
 </section>
 
@@ -661,27 +563,49 @@ a{text-decoration:none;color:inherit}
           <div class="detail-stats" id="detailStats"></div>
           <div class="detail-section-t">Ce qu'il y a dedans</div>
           <div class="detail-feats" id="detailFeats"></div>
-          <button class="btn-dark" onclick="go('contact')"><span class="ms">chat</span>Discuter de ce projet</button>
+          <div class="detail-actions"><button class="btn-dark" onclick="go('contact')"><span class="ms">chat</span>Discuter de ce projet</button><a class="phone-open-btn" id="detailLink" href="" target="_blank" rel="noopener" style="display:none;padding:14px 22px;font-size:15px"><span class="ms" style="font-size:18px">open_in_new</span>Voir le site</a></div>
         </div>
         <div class="phone-mockup" id="phoneMockup" style="display:none">
           <div class="phone-frame"><iframe id="phoneIframe" src="" scrolling="yes" loading="lazy" allow="fullscreen"></iframe></div>
-          <a class="phone-open-btn" id="phoneOpenBtn" href="" target="_blank"><span class="ms" style="font-size:16px">open_in_new</span>Ouvrir en vrai</a>
+          <a class="phone-open-btn" id="phoneOpenBtn" href="" target="_blank" rel="noopener"><span class="ms" style="font-size:16px">open_in_new</span>Ouvrir</a>
         </div>
       </div>
     </div>
   </div>
   <div class="wrap"><div class="footer"><div class="footer-grid">
-    <div><div class="footer-brand" style="flex-direction:column;gap:0;align-items:flex-start"><span style="font-size:22px;font-weight:800;color:var(--green);letter-spacing:-0.04em;line-height:1;display:block">Uber</span><span style="font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-0.04em;line-height:1;display:block">Dev</span></div><div class="footer-tag">Envie d'un produit comme celui-ci ?</div></div>
+    <div><div class="footer-brand"><span style="font-size:22px;font-weight:800;color:var(--green);letter-spacing:-0.04em;line-height:1;display:block">Uber</span><span style="font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-0.04em;line-height:1;display:block">Dev</span></div><div class="footer-tag">Envie d'un produit comme celui-ci ?</div></div>
     <div class="footer-meta">© 2026</div>
   </div></div></div>
 </section>
 
 <!-- ============ STACK ============ -->
+<style>
+.pill{padding:9px 16px;border-radius:99px;background:rgba(255,255,255,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line);font-size:13px;font-weight:600}
+.tech-ic{display:flex;flex-direction:column;align-items:center;gap:6px}
+.tech-ic div{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.tech-ic span.l{font-size:10px;font-weight:600;text-align:center}
+.st-group{padding:0 16px 32px}
+.st-group h4{display:flex;align-items:center;gap:8px;margin-bottom:12px;font-size:16px;font-weight:800}
+.st-group h4 .ms{font-size:20px}
+.st-chips{display:flex;gap:8px;flex-wrap:wrap}
+.st-sep{height:1px;background:var(--line);margin:0 16px 32px}
+.tl-dot{position:absolute;left:50%;top:16px;transform:translateX(-50%);width:10px;height:10px;border-radius:50%;background:var(--green);border:2px solid #fff;z-index:2}
+.tl-card{width:45%;padding:14px;border-radius:12px}
+.tl-card .t{font-size:13px;font-weight:800;margin-bottom:4px}
+.tl-card p{font-size:11px;color:var(--muted);line-height:1.5;margin-bottom:8px}
+.tl-card .tg{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px}
+.tl-card .tg span{background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700}
+.tl-card .tg .sold{background:#fff7e6;color:#d97706}.tl-card .tg .mg{background:#f0f0f0;color:#555}.tl-card .tg .sal{background:#fff0f0;color:#e84545}
+.tl-card .d{font-size:11px;font-weight:700;color:var(--green)}
+.ab-li{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);gap:12px}
+.ab-li>div{display:flex;align-items:center;gap:10px}.ab-li .ms{color:var(--muted)}
+.ab-li>div span:last-child{font-size:15px;font-weight:500}
+.ab-li>span,.ab-li>a{font-size:13px;font-weight:700;color:var(--muted);text-align:right}
+</style>
 <section class="view" id="view-stack">
   <div style="max-width:720px;margin:0 auto">
     <div style="padding:16px 0 0;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);margin-bottom:8px"><button onclick="go('home')" style="background:none;border:none;cursor:pointer;padding:4px;display:flex;align-items:center"><span class="ms" style="font-size:22px">arrow_back</span></button><span style="font-size:16px;font-weight:800">Ma Cuisine Technique</span></div>
 
-    <!-- HEADER -->
     <div style="padding:24px 16px 16px;display:flex;align-items:flex-start;justify-content:space-between">
       <div>
         <h2 style="font-size:32px;font-weight:800;letter-spacing:-0.03em;line-height:1.1;margin-bottom:6px">Ma Cuisine<br>Technique</h2>
@@ -691,442 +615,140 @@ a{text-decoration:none;color:inherit}
     </div>
 
     <!-- FOCUS ACTUEL -->
-    <div style="margin:0 16px 20px;background:var(--surface);border-radius:12px;padding:20px;border:1px solid var(--line)">
+    <div class="g-card" style="margin:0 16px 20px;padding:20px">
       <div style="font-size:16px;font-weight:800;margin-bottom:16px">Focus Actuel</div>
-      <div style="display:flex;flex-direction:column;gap:14px">
-        <div>
-          <div style="display:flex;justify-content:space-between;margin-bottom:6px"><span style="font-size:13px;font-weight:600">Growth & acquisition</span><span style="font-size:13px;font-weight:700;color:var(--green)">85%</span></div>
-          <div style="height:5px;background:var(--surface-2);border-radius:99px;overflow:hidden"><div class="focus-fill" data-pct="85" style="height:100%;background:var(--green);border-radius:99px;width:0;transition:width 1.1s cubic-bezier(0.22,1,0.36,1)"></div></div>
-        </div>
-        <div>
-          <div style="display:flex;justify-content:space-between;margin-bottom:6px"><span style="font-size:13px;font-weight:600">IA & automatisation</span><span style="font-size:13px;font-weight:700;color:var(--green)">80%</span></div>
-          <div style="height:5px;background:var(--surface-2);border-radius:99px;overflow:hidden"><div class="focus-fill" data-pct="80" style="height:100%;background:var(--green);border-radius:99px;width:0;transition:width 1.1s cubic-bezier(0.22,1,0.36,1)"></div></div>
-        </div>
-        <div>
-          <div style="display:flex;justify-content:space-between;margin-bottom:6px"><span style="font-size:13px;font-weight:600">Développement Full Stack</span><span style="font-size:13px;font-weight:700;color:var(--green)">75%</span></div>
-          <div style="height:5px;background:var(--surface-2);border-radius:99px;overflow:hidden"><div class="focus-fill" data-pct="75" style="height:100%;background:var(--green);border-radius:99px;width:0;transition:width 1.1s cubic-bezier(0.22,1,0.36,1)"></div></div>
-        </div>
-        <div>
-          <div style="display:flex;justify-content:space-between;margin-bottom:6px"><span style="font-size:13px;font-weight:600">Interfaces & UX</span><span style="font-size:13px;font-weight:700;color:var(--green)">70%</span></div>
-          <div style="height:5px;background:var(--surface-2);border-radius:99px;overflow:hidden"><div class="focus-fill" data-pct="70" style="height:100%;background:var(--green);border-radius:99px;width:0;transition:width 1.1s cubic-bezier(0.22,1,0.36,1)"></div></div>
-        </div>
-      </div>
+      <div style="display:flex;flex-direction:column;gap:14px" id="focusList"></div>
     </div>
 
-    <!-- SEARCH -->
-    <div style="padding:0 16px 16px">
-      <div style="display:flex;align-items:center;gap:10px;background:var(--surface);border-radius:99px;padding:12px 18px;border:1px solid var(--line)">
-        <span class="ms" style="font-size:18px;color:var(--muted)">search</span>
-        <span style="font-size:14px;color:var(--muted);font-weight:500">Rechercher une compétence...</span>
-      </div>
-    </div>
-
-    <!-- CATEGORIES CHIPS -->
+    <!-- CATEGORIES -->
     <div style="padding:0 16px 20px">
       <div style="font-size:15px;font-weight:800;margin-bottom:12px">Les Techniques du Chef</div>
-      <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:8px">
-        <div style="display:flex;flex-direction:column;align-items:center;gap:6px">
-          <div style="width:48px;height:48px;background:var(--surface);border-radius:50%;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)"><span class="ms" style="font-size:20px">trending_up</span></div>
-          <span style="font-size:10px;font-weight:600;text-align:center">Growth</span>
-        </div>
-        <div style="display:flex;flex-direction:column;align-items:center;gap:6px">
-          <div style="width:48px;height:48px;background:var(--surface);border-radius:50%;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)"><span class="ms" style="font-size:20px">neurology</span></div>
-          <span style="font-size:10px;font-weight:600;text-align:center">IA</span>
-        </div>
-        <div style="display:flex;flex-direction:column;align-items:center;gap:6px">
-          <div style="width:48px;height:48px;background:var(--surface);border-radius:50%;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)"><span class="ms" style="font-size:20px">code</span></div>
-          <span style="font-size:10px;font-weight:600;text-align:center">Build</span>
-        </div>
-        <div style="display:flex;flex-direction:column;align-items:center;gap:6px">
-          <div style="width:48px;height:48px;background:var(--surface);border-radius:50%;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)"><span class="ms" style="font-size:20px">search</span></div>
-          <span style="font-size:10px;font-weight:600;text-align:center">SEO</span>
-        </div>
-        <div style="display:flex;flex-direction:column;align-items:center;gap:6px">
-          <div style="width:48px;height:48px;background:var(--surface);border-radius:50%;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)"><span class="ms" style="font-size:20px">contacts</span></div>
-          <span style="font-size:10px;font-weight:600;text-align:center">CRM</span>
-        </div>
-        <div style="display:flex;flex-direction:column;align-items:center;gap:6px">
-          <div style="width:48px;height:48px;background:var(--surface);border-radius:50%;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)"><span class="ms" style="font-size:20px">bar_chart</span></div>
-          <span style="font-size:10px;font-weight:600;text-align:center">Data</span>
-        </div>
-      </div>
+      <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:8px" id="techIcons"></div>
     </div>
+    <div class="st-sep" style="margin-bottom:20px"></div>
+    <div id="stackGroups"></div>
 
-    <!-- DIVIDER -->
-    <div style="height:1px;background:var(--line);margin:0 16px 20px"></div>
-
-    <!-- GROWTH -->
-    <div style="padding:0 16px 32px">
-      <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px">
-        <span class="ms" style="font-size:20px">trending_up</span>
-        <span style="font-size:16px;font-weight:800">Growth & Performance</span>
-      </div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">A/B Testing</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Funnels</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Cold email</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">SEO programmatique</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Landing pages</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Analytics</span>
-      </div>
-    </div>
-
-    <div style="height:1px;background:var(--line);margin:0 16px 32px"></div>
-    <!-- IA -->
-    <div style="padding:0 16px 32px">
-      <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px">
-        <span class="ms" style="font-size:20px">neurology</span>
-        <span style="font-size:16px;font-weight:800">IA & Automatisation</span>
-      </div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Claude / Anthropic API</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Prompt engineering</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Agents</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Scraping</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Workflows automatisés</span>
-      </div>
-    </div>
-
-    <div style="height:1px;background:var(--line);margin:0 16px 32px"></div>
-    <!-- BUILD -->
-    <div style="padding:0 16px 32px">
-      <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px">
-        <span class="ms" style="font-size:20px">code</span>
-        <span style="font-size:16px;font-weight:800">Build (Full Stack)</span>
-      </div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">HTML/JS</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Supabase</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Vercel</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">GitHub</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Design systems</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">APIs REST</span>
-      </div>
-    </div>
-
-    <div style="height:1px;background:var(--line);margin:0 16px 32px"></div>
-    <!-- SEO -->
-    <div style="padding:0 16px 32px">
-      <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px">
-        <span class="ms" style="font-size:20px">search</span>
-        <span style="font-size:16px;font-weight:800">SEO Expertises</span>
-      </div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Matrixify</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Shopify SEO</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Long-tail strategy</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Contenu programmatique</span>
-      </div>
-    </div>
-
-    <div style="height:1px;background:var(--line);margin:0 16px 32px"></div>
-    <!-- CRM -->
-    <div style="padding:0 16px 32px">
-      <div style="display:flex;align-items:center;gap:8px;margin-bottom:14px">
-        <span class="ms" style="font-size:20px">contacts</span>
-        <span style="font-size:16px;font-weight:800">CRM & Outreach</span>
-      </div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">HubSpot</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Notion</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Airtable</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Zapier</span>
-      </div>
-    </div>
-
-    <div style="height:1px;background:var(--line);margin:0 16px 32px"></div>
-    <!-- DATA -->
-    <div style="padding:0 16px 32px">
-      <div style="display:flex;align-items:center;gap:8px;margin-bottom:14px">
-        <span class="ms" style="font-size:20px">bar_chart</span>
-        <span style="font-size:16px;font-weight:800">Data & Analytics</span>
-      </div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Google Analytics</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Search Console</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">Metabase</span>
-        <span style="padding:9px 16px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600">PostgreSQL</span>
-      </div>
-    </div>
-
-    <div style="height:1px;background:var(--line);margin:0 16px 32px"></div>
     <!-- CTA -->
-    <div style="margin:8px 16px 40px;background:var(--ink);border-radius:16px;padding:32px 24px;position:relative;overflow:hidden">
-      <div style="position:absolute;right:-20px;bottom:-20px;width:120px;height:120px;border-radius:50%;background:var(--green);opacity:0.2"></div>
+    <div class="dark-glass" style="margin:8px 16px 40px;border-radius:16px;padding:32px 24px;position:relative;overflow:hidden">
+      <div style="position:absolute;right:-20px;bottom:-20px;width:120px;height:120px;border-radius:50%;background:var(--green);opacity:0.25"></div>
       <div style="position:relative;z-index:1">
         <div style="font-size:22px;font-weight:800;color:#fff;line-height:1.2;margin-bottom:10px">Prêt pour le<br>prochain plat ?</div>
         <p style="font-size:13px;color:rgba(255,255,255,0.6);margin-bottom:20px">Réservez un entretien pour discuter de l'implémentation de ces solutions.</p>
         <button onclick="openBooking()" style="background:var(--green);color:#fff;padding:13px 24px;border-radius:99px;border:none;font-size:14px;font-weight:800;cursor:pointer;font-family:inherit">Ajouter un entretien</button>
       </div>
     </div>
-
   </div>
   <div class="wrap"><div class="footer"><div class="footer-grid">
-    <div><div class="footer-brand" style="flex-direction:column;gap:0;align-items:flex-start"><span style="font-size:22px;font-weight:800;color:var(--green);letter-spacing:-0.04em;line-height:1;display:block">Uber</span><span style="font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-0.04em;line-height:1;display:block">Dev</span></div><div class="footer-tag">Construit avec précision.</div></div>
-    <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><div style="font-size:9px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--green)">Page éphémère · Créée pour Unipros</div><div class="footer-meta">© 2026 · STACK</div></div>
+    <div><div class="footer-brand"><span style="font-size:22px;font-weight:800;color:var(--green);letter-spacing:-0.04em;line-height:1;display:block">Uber</span><span style="font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-0.04em;line-height:1;display:block">Dev</span></div><div class="footer-tag">Construit avec précision.</div></div>
+    <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><div style="font-size:9px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--green)" data-co="tag">Portfolio · Lucas Fernandez</div><div class="footer-meta">© 2026 · STACK</div></div>
   </div></div></div>
 </section>
 
 <!-- ============ CV ============ -->
 <section class="view" id="view-cv">
   <div style="max-width:720px;margin:0 auto">
-    <div style="padding:16px 16px 0;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);margin-bottom:0"><button onclick="go('home')" style="background:none;border:none;cursor:pointer;padding:4px;display:flex;align-items:center"><span class="ms" style="font-size:22px">arrow_back</span></button><span style="font-size:16px;font-weight:800">CV</span></div>
+    <div style="padding:16px 16px 0;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line)"><button onclick="go('home')" style="background:none;border:none;cursor:pointer;padding:4px;display:flex;align-items:center"><span class="ms" style="font-size:22px">arrow_back</span></button><span style="font-size:16px;font-weight:800">CV</span></div>
 
-    <!-- HERO PROFILE -->
     <div style="padding:24px 16px 16px">
       <h2 style="font-size:32px;font-weight:800;letter-spacing:-0.03em;margin-bottom:6px">Lucas Fernandez</h2>
-      <div style="display:flex;align-items:center;gap:4px;color:var(--muted);font-size:13px;font-weight:600;margin-bottom:12px">
-        <span class="ms ms-fill" style="font-size:14px">location_on</span>
-        Villeneuve-lès-Avignon
-      </div>
+      <div style="display:flex;align-items:center;gap:4px;color:var(--muted);font-size:13px;font-weight:600;margin-bottom:12px"><span class="ms ms-fill" style="font-size:14px">location_on</span>Villeneuve-lès-Avignon</div>
       <p style="font-size:15px;font-weight:500;color:var(--ink-2);margin-bottom:12px">Dev Full Stack · Growth Hacker · AI Builder</p>
       <div style="display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px">
-        <span style="background:var(--surface);padding:5px 12px;border-radius:8px;font-size:12px;font-weight:600;white-space:nowrap">29 ans</span>
-        <span style="background:var(--surface);padding:5px 12px;border-radius:8px;font-size:12px;font-weight:600;white-space:nowrap">Français, Anglais, Espagnol</span>
-        <span style="background:var(--surface);padding:5px 12px;border-radius:8px;font-size:12px;font-weight:600;white-space:nowrap">Langue de bois : nul</span>
+        <span class="g-pill" style="padding:5px 12px;border-radius:8px;font-size:12px;font-weight:600;white-space:nowrap">29 ans</span>
+        <span class="g-pill" style="padding:5px 12px;border-radius:8px;font-size:12px;font-weight:600;white-space:nowrap">Français, Anglais, Espagnol</span>
+        <span class="g-pill" style="padding:5px 12px;border-radius:8px;font-size:12px;font-weight:600;white-space:nowrap">Langue de bois : nul</span>
       </div>
     </div>
 
-    <!-- DIVIDER -->
-    <div style="height:8px;background:var(--surface)"></div>
+    <div style="height:8px;background:rgba(0,0,0,.03)"></div>
 
-    <!-- BLOC POSITIONNEMENT -->
     <div style="padding:20px 16px">
-      <div style="background:var(--ink);border-radius:12px;padding:24px">
-        <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--green);margin-bottom:10px">Mon positionnement · Unipros</div>
-        <p style="font-size:14px;color:rgba(255,255,255,0.85);line-height:1.7;margin:0;font-style:italic">"Mes projets tournent en gérance ou ont été cédés. L'entrepreneuriat solo est une belle école, mais j'ai réalisé que travailler seul n'est pas ce que je préfère. Je serais ravi d'intégrer une vraie équipe, de contribuer à un projet commun et de m'inscrire dans quelque chose qui dure. Unipros coche tout."</p>
+      <div class="dark-glass" style="border-radius:14px;padding:24px">
+        <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--green);margin-bottom:10px" data-co="pos">Mon positionnement</div>
+        <p style="font-size:14px;color:rgba(255,255,255,0.85);line-height:1.7;margin:0;font-style:italic">"Mes projets tournent en gérance ou ont été cédés. L'entrepreneuriat solo est une belle école, mais j'ai réalisé que travailler seul n'est pas ce que je préfère. Je serais ravi d'intégrer une vraie équipe, de contribuer à un projet commun et de m'inscrire dans quelque chose qui dure.<span data-co="quote"></span>"</p>
       </div>
     </div>
 
-    <!-- DIVIDER -->
-    <div style="height:8px;background:var(--surface)"></div>
+    <div style="height:8px;background:rgba(0,0,0,.03)"></div>
 
-    <!-- MON MENU (TIMELINE) -->
     <section style="padding:20px 16px">
       <h3 style="font-size:20px;font-weight:800;letter-spacing:-0.02em;margin-bottom:20px">Mon Menu</h3>
       <div style="position:relative">
         <div style="position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--line);transform:translateX(-50%)"></div>
-        <div style="display:flex;flex-direction:column;gap:20px">
-
-          <!-- L -->
-          <div style="position:relative;display:flex;justify-content:flex-start">
-            <div style="position:absolute;left:50%;top:16px;transform:translateX(-50%);width:10px;height:10px;border-radius:50%;background:var(--green);border:2px solid #fff;z-index:2"></div>
-            <div style="width:45%;background:var(--surface);padding:14px;border-radius:10px;border:1px solid var(--line)">
-              <div style="font-size:13px;font-weight:800;margin-bottom:4px">Stacker · Stacker Pro</div>
-              <p style="font-size:11px;color:var(--muted);line-height:1.5;margin-bottom:8px">Marketplace B2B connectant entreprises et commerciaux indépendants. Dashboards premium, achat de RDV qualifiés.</p>
-              <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px"><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Marketplace</span><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">SaaS B2B</span><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Gérance</span></div>
-              <div style="font-size:11px;font-weight:700;color:var(--green)">2026 - Présent</div>
-            </div>
-          </div>
-
-          <!-- R -->
-          <div style="position:relative;display:flex;justify-content:flex-end">
-            <div style="position:absolute;left:50%;top:16px;transform:translateX(-50%);width:10px;height:10px;border-radius:50%;background:var(--green);border:2px solid #fff;z-index:2"></div>
-            <div style="width:45%;background:var(--surface);padding:14px;border-radius:10px;border:1px solid var(--line)">
-              <div style="font-size:13px;font-weight:800;margin-bottom:4px">Huntlist</div>
-              <p style="font-size:11px;color:var(--muted);line-height:1.5;margin-bottom:8px">SaaS de prospection B2B piloté par IA. Emails auto, pilote auto, gestion d'objections live.</p>
-              <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px"><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">IA</span><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Anthropic</span><span style="background:#fff7e6;color:#d97706;padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Vendu</span></div>
-              <div style="font-size:11px;font-weight:700;color:var(--green)">2025 - 2026</div>
-            </div>
-          </div>
-
-          <!-- L -->
-          <div style="position:relative;display:flex;justify-content:flex-start">
-            <div style="position:absolute;left:50%;top:16px;transform:translateX(-50%);width:10px;height:10px;border-radius:50%;background:var(--green);border:2px solid #fff;z-index:2"></div>
-            <div style="width:45%;background:var(--surface);padding:14px;border-radius:10px;border:1px solid var(--line)">
-              <div style="font-size:13px;font-weight:800;margin-bottom:4px">Cœur de Ville · InRoom</div>
-              <p style="font-size:11px;color:var(--muted);line-height:1.5;margin-bottom:8px">Civic Tech & Hôtellerie. App multi-villes, AR, gamification, fidélité.</p>
-              <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px"><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Civic Tech</span><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">AR</span><span style="background:#f0f0f0;color:#555;padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Gérance</span></div>
-              <div style="font-size:11px;font-weight:700;color:var(--green)">2025 - 2026</div>
-            </div>
-          </div>
-
-          <!-- R -->
-          <div style="position:relative;display:flex;justify-content:flex-end">
-            <div style="position:absolute;left:50%;top:16px;transform:translateX(-50%);width:10px;height:10px;border-radius:50%;background:var(--green);border:2px solid #fff;z-index:2"></div>
-            <div style="width:45%;background:var(--surface);padding:14px;border-radius:10px;border:1px solid var(--line)">
-              <div style="font-size:13px;font-weight:800;margin-bottom:4px">Commercial Terrain</div>
-              <p style="font-size:11px;color:var(--muted);line-height:1.5;margin-bottom:8px">Prospection et vente face-à-face dans la rénovation énergétique. Closing haute pression.</p>
-              <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px"><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Vente</span><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Closing</span><span style="background:#fff0f0;color:#e84545;padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Salarié</span></div>
-              <div style="font-size:11px;font-weight:700;color:var(--green)">2022 - 2025</div>
-            </div>
-          </div>
-
-          <!-- L -->
-          <div style="position:relative;display:flex;justify-content:flex-start">
-            <div style="position:absolute;left:50%;top:16px;transform:translateX(-50%);width:10px;height:10px;border-radius:50%;background:var(--green);border:2px solid #fff;z-index:2"></div>
-            <div style="width:45%;background:var(--surface);padding:14px;border-radius:10px;border:1px solid var(--line)">
-              <div style="font-size:13px;font-weight:800;margin-bottom:4px">Alma · Seoia</div>
-              <p style="font-size:11px;color:var(--muted);line-height:1.5;margin-bottom:8px">Agence Web & SEO. Acquisition organique, SEO programmatique.</p>
-              <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px"><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">SEO</span><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Web</span><span style="background:#f0f0f0;color:#555;padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Gérance</span></div>
-              <div style="font-size:11px;font-weight:700;color:var(--green)">2022 - Présent</div>
-            </div>
-          </div>
-
-          <!-- R -->
-          <div style="position:relative;display:flex;justify-content:flex-end">
-            <div style="position:absolute;left:50%;top:16px;transform:translateX(-50%);width:10px;height:10px;border-radius:50%;background:var(--green);border:2px solid #fff;z-index:2"></div>
-            <div style="width:45%;background:var(--surface);padding:14px;border-radius:10px;border:1px solid var(--line)">
-              <div style="font-size:13px;font-weight:800;margin-bottom:4px">Forge SEO</div>
-              <p style="font-size:11px;color:var(--muted);line-height:1.5;margin-bottom:8px">Logiciel d'automatisation SEO développé en interne. Génération programmatique de pages, stratégie longue traîne. A contribué à générer 1M€ de CA via le SEO seul.</p>
-              <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px"><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">SEO</span><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Automatisation</span><span style="background:#f0f0f0;color:#555;padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Interne</span></div>
-              <div style="font-size:11px;font-weight:700;color:var(--green)">2021</div>
-            </div>
-          </div>
-
-          <!-- L -->
-          <div style="position:relative;display:flex;justify-content:flex-start">
-            <div style="position:absolute;left:50%;top:16px;transform:translateX(-50%);width:10px;height:10px;border-radius:50%;background:var(--green);border:2px solid #fff;z-index:2"></div>
-            <div style="width:45%;background:var(--surface);padding:14px;border-radius:10px;border:1px solid var(--line)">
-              <div style="font-size:13px;font-weight:800;margin-bottom:4px">E-commerces</div>
-              <p style="font-size:11px;color:var(--muted);line-height:1.5;margin-bottom:8px">Shopify, Dropshipping & Marques propres. Gestion catalogue 230+ SKUs. Code + Shopify API.</p>
-              <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px"><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Shopify</span><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">E-com</span></div>
-              <div style="font-size:11px;font-weight:700;color:var(--green)">2021 - 2023</div>
-            </div>
-          </div>
-
-          <!-- R -->
-          <div style="position:relative;display:flex;justify-content:flex-end">
-            <div style="position:absolute;left:50%;top:16px;transform:translateX(-50%);width:10px;height:10px;border-radius:50%;background:var(--green);border:2px solid #fff;z-index:2"></div>
-            <div style="width:45%;background:var(--surface);padding:14px;border-radius:10px;border:1px solid var(--line)">
-              <div style="font-size:13px;font-weight:800;margin-bottom:4px">Carreleur</div>
-              <p style="font-size:11px;color:var(--muted);line-height:1.5;margin-bottom:8px">Pose de carrelage en Suisse. Rigueur technique et discipline de chantier.</p>
-              <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px"><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Artisanat</span><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Suisse</span><span style="background:#fff0f0;color:#e84545;padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Salarié</span></div>
-              <div style="font-size:11px;font-weight:700;color:var(--green)">2018 - 2020</div>
-            </div>
-          </div>
-
-          <!-- L -->
-          <div style="position:relative;display:flex;justify-content:flex-start">
-            <div style="position:absolute;left:50%;top:16px;transform:translateX(-50%);width:10px;height:10px;border-radius:50%;background:var(--green);border:2px solid #fff;z-index:2"></div>
-            <div style="width:45%;background:var(--surface);padding:14px;border-radius:10px;border:1px solid var(--line)">
-              <div style="font-size:13px;font-weight:800;margin-bottom:4px">Conducteur · Baladine</div>
-              <p style="font-size:11px;color:var(--muted);line-height:1.5;margin-bottom:8px">Transport de personnes à Avignon. Service client et ponctualité.</p>
-              <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px"><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Transport</span><span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Avignon</span><span style="background:#fff0f0;color:#e84545;padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">Salarié</span></div>
-              <div style="font-size:11px;font-weight:700;color:var(--green)">2017 - 2018</div>
-            </div>
-          </div>
-
-        </div>
+        <div style="display:flex;flex-direction:column;gap:20px" id="cvTimeline"></div>
       </div>
     </section>
 
-    <!-- DIVIDER -->
-    <div style="height:8px;background:var(--surface)"></div>
+    <div style="height:8px;background:rgba(0,0,0,.03)"></div>
 
-    <!-- MES INGRÉDIENTS -->
     <section style="padding:20px 16px">
       <h3 style="font-size:20px;font-weight:800;letter-spacing:-0.02em;margin-bottom:16px">Mes Ingrédients</h3>
       <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:20px">
-        <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">
-          <div style="width:52px;height:52px;background:var(--surface);border-radius:50%;display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:22px">trending_up</span></div>
-          <span style="font-size:11px;font-weight:600">Growth</span>
-        </div>
-        <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">
-          <div style="width:52px;height:52px;background:var(--surface);border-radius:50%;display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:22px">neurology</span></div>
-          <span style="font-size:11px;font-weight:600">IA</span>
-        </div>
-        <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">
-          <div style="width:52px;height:52px;background:var(--surface);border-radius:50%;display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:22px">code</span></div>
-          <span style="font-size:11px;font-weight:600">Build</span>
-        </div>
-        <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">
-          <div style="width:52px;height:52px;background:var(--surface);border-radius:50%;display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:22px">search</span></div>
-          <span style="font-size:11px;font-weight:600">SEO</span>
-        </div>
+        <div class="tech-ic"><div class="glass"><span class="ms" style="font-size:22px">trending_up</span></div><span class="l" style="font-size:11px">Growth</span></div>
+        <div class="tech-ic"><div class="glass"><span class="ms" style="font-size:22px">neurology</span></div><span class="l" style="font-size:11px">IA</span></div>
+        <div class="tech-ic"><div class="glass"><span class="ms" style="font-size:22px">code</span></div><span class="l" style="font-size:11px">Build</span></div>
+        <div class="tech-ic"><div class="glass"><span class="ms" style="font-size:22px">search</span></div><span class="l" style="font-size:11px">SEO</span></div>
       </div>
     </section>
 
-    <!-- DIVIDER -->
-    <div style="height:8px;background:var(--surface)"></div>
+    <div style="height:8px;background:rgba(0,0,0,.03)"></div>
 
-    <!-- À PROPOS DU CHEF -->
     <section style="padding:20px 16px">
       <h3 style="font-size:20px;font-weight:800;letter-spacing:-0.02em;margin-bottom:4px">À propos du Chef</h3>
       <ul style="list-style:none">
-        <li style="display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line)"><div style="display:flex;align-items:center;gap:10px"><span class="ms" style="color:var(--muted)">cake</span><span style="font-size:15px;font-weight:500">Âge</span></div><span style="font-size:13px;font-weight:700;color:var(--muted)">29 ans</span></li>
-        <li style="display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line)"><div style="display:flex;align-items:center;gap:10px"><span class="ms" style="color:var(--muted)">language</span><span style="font-size:15px;font-weight:500">Langues</span></div><span style="font-size:13px;font-weight:700;color:var(--muted)">FR, EN, ES</span></li>
-        <li style="display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line)"><div style="display:flex;align-items:center;gap:10px"><span class="ms" style="color:var(--muted)">interests</span><span style="font-size:15px;font-weight:500">Centres d'intérêt</span></div><span style="font-size:13px;font-weight:700;color:var(--muted)">Sport, Voyage, Cuisine, Échecs</span></li>
-        <li style="display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line)"><div style="display:flex;align-items:center;gap:10px"><span class="ms" style="color:var(--muted)">mail</span><span style="font-size:15px;font-weight:500">Email</span></div><a href="mailto:fernandezlucas.pro@outlook.fr" style="font-size:13px;font-weight:700;color:var(--muted);text-decoration:none">fernandezlucas.pro@outlook.fr</a></li>
-        <li style="display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line)"><div style="display:flex;align-items:center;gap:10px"><span class="ms" style="color:var(--muted)">phone</span><span style="font-size:15px;font-weight:500">Téléphone</span></div><a href="tel:0750983367" style="font-size:13px;font-weight:700;color:var(--muted);text-decoration:none">07 50 98 33 67</a></li>
-        <li style="display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line)"><div style="display:flex;align-items:center;gap:10px"><span class="ms" style="color:var(--muted)">location_on</span><span style="font-size:15px;font-weight:500">Adresse</span></div><span style="font-size:13px;font-weight:700;color:var(--muted)">4 impasse Jean Roussière</span></li>
-        <li style="display:flex;align-items:center;justify-content:space-between;padding:14px 0"><div style="display:flex;align-items:center;gap:10px"><span class="ms" style="color:var(--muted)">directions_car</span><span style="font-size:15px;font-weight:500">Permis</span></div><span style="font-size:13px;font-weight:700;color:var(--muted)">Permis B · Véhiculé</span></li>
+        <li class="ab-li"><div><span class="ms">cake</span><span>Âge</span></div><span>29 ans</span></li>
+        <li class="ab-li"><div><span class="ms">language</span><span>Langues</span></div><span>FR, EN, ES</span></li>
+        <li class="ab-li"><div><span class="ms">interests</span><span>Centres d'intérêt</span></div><span>Sport, Voyage, Cuisine, Échecs</span></li>
+        <li class="ab-li"><div><span class="ms">mail</span><span>Email</span></div><a href="mailto:fernandezlucas.pro@outlook.fr">fernandezlucas.pro@outlook.fr</a></li>
+        <li class="ab-li"><div><span class="ms">phone</span><span>Téléphone</span></div><a href="tel:0750983367">07 50 98 33 67</a></li>
+        <li class="ab-li"><div><span class="ms">location_on</span><span>Adresse</span></div><span>4 impasse Jean Roussière</span></li>
+        <li class="ab-li" style="border-bottom:none"><div><span class="ms">directions_car</span><span>Permis</span></div><span>Permis B · Véhiculé</span></li>
       </ul>
     </section>
 
-    <!-- CTA PASSER COMMANDE -->
     <div style="padding:16px;margin-bottom:16px">
-      <button onclick="openBooking()" style="width:100%;background:var(--ink);color:#fff;padding:16px;border-radius:10px;border:none;font-size:16px;font-weight:800;cursor:pointer;font-family:inherit;display:flex;align-items:center;justify-content:center;gap:8px">Passer commande <span class="ms">chevron_right</span></button>
+      <button onclick="openBooking()" style="width:100%;background:var(--ink);color:#fff;padding:16px;border-radius:12px;border:none;font-size:16px;font-weight:800;cursor:pointer;font-family:inherit;display:flex;align-items:center;justify-content:center;gap:8px">Passer commande <span class="ms">chevron_right</span></button>
       <button onclick="openLdm()" style="width:100%;background:none;color:var(--muted);padding:10px;border:none;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit;margin-top:8px;display:flex;align-items:center;justify-content:center;gap:6px"><span class="ms" style="font-size:16px">description</span>Voir la lettre de motivation</button>
       <p style="text-align:center;font-size:12px;color:var(--muted-2);margin-top:6px">Temps de réponse : Généralement sous 24h</p>
     </div>
-
   </div>
   <div class="wrap"><div class="footer"><div class="footer-grid">
-    <div><div class="footer-brand" style="flex-direction:column;gap:0;align-items:flex-start"><span style="font-size:22px;font-weight:800;color:var(--green);letter-spacing:-0.04em;line-height:1;display:block">Uber</span><span style="font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-0.04em;line-height:1;display:block">Dev</span></div><div class="footer-tag">Un parcours, un écosystème.</div></div>
-    <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><div style="font-size:9px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--green)">Page éphémère · Créée pour Unipros</div><div class="footer-meta">© 2026 · SINCE THE START</div></div>
-  </div></div></div>
-</section>
-<section class="view" id="view-about">
-  <div class="wrap">
-    <div class="section">
-      <div class="section-head reveal"><h2 class="section-title">Le parcours</h2></div>
-      <div class="tl">
-        <div class="tl-item reveal"><div class="tl-top"><div class="tl-role">L'écosystème Stacker</div><div class="tl-period">2026 — PRÉSENT</div></div><div class="tl-org">Fondateur · Produit & Stratégie</div><ul class="tl-points"><li><span class="ms">bolt</span>Marketplace de vente connectant entreprises et commerciaux indépendants, avec une plateforme B2B complète (RDV, UGC, force de vente).</li><li><span class="ms">bolt</span>Mes propres SaaS servent de premières missions — résolution du problème de l'œuf et la poule.</li><li><span class="ms">bolt</span>Design system premium, onboardings, abonnements récurrents, calculateurs live.</li></ul><div class="tl-stack"><span class="card-tag">HTML/JS</span><span class="card-tag">Supabase</span><span class="card-tag">Vercel</span></div></div>
-        <div class="tl-item reveal"><div class="tl-top"><div class="tl-role">Cœur de Ville · InRoom</div><div class="tl-period">2025 — 2026</div></div><div class="tl-org">Builder · Produits verticaux</div><ul class="tl-points"><li><span class="ms">storefront</span>Application civic-tech multi-villes pour dynamiser le commerce local, en déploiement au Grand Avignon.</li><li><span class="ms">hotel</span>Concierge digital premium pour l'hôtellerie avec interfaces staff, prestataires et clients.</li><li><span class="ms">picture_as_pdf</span>Pipeline de génération de PDF professionnels pour les pitchs municipaux.</li></ul><div class="tl-stack"><span class="card-tag">Playwright</span><span class="card-tag">Open-Meteo</span><span class="card-tag">localStorage</span></div></div>
-        <div class="tl-item reveal"><div class="tl-top"><div class="tl-role">Huntlist · Alma.+</div><div class="tl-period">2025</div></div><div class="tl-org">AI Builder · SaaS B2B</div><ul class="tl-points"><li><span class="ms">smart_toy</span>SaaS de prospection piloté par IA : emails générés automatiquement, pilote automatique et gestion d'objections en direct pendant les appels.</li><li><span class="ms">travel_explore</span>Agrégation multi-sources (Google Maps, INSEE, BODACC), intégration Gmail OAuth et paiements récurrents, zéro config côté client.</li></ul><div class="tl-stack"><span class="card-tag">IA</span><span class="card-tag">Anthropic API</span><span class="card-tag">Gmail OAuth</span></div></div>
-        <div class="tl-item reveal"><div class="tl-top"><div class="tl-role">Alma Company · Seoia Partners</div><div class="tl-period">FONDATIONS</div></div><div class="tl-org">Fondateur · Agences</div><ul class="tl-points"><li><span class="ms">web</span>Agence web (Alma) et agence SEO (Seoia) — le moteur cash-flow qui finance les ventures produit.</li><li><span class="ms">trending_up</span>SEO programmatique à grande échelle : 153+ pages comparatives générées pour positionner des boutiques sur la longue traîne.</li><li><span class="ms">shopping_cart</span>Gestion de sites e-commerce et exploration de marques (perfumerie DIY, streetwear).</li></ul><div class="tl-stack"><span class="card-tag">Web</span><span class="card-tag">SEO</span><span class="card-tag">E-commerce</span></div></div>
-      </div>
-    </div>
-  </div>
-  <div class="wrap"><div class="footer"><div class="footer-grid">
-    <div><div class="footer-brand" style="flex-direction:column;gap:0;align-items:flex-start"><span style="font-size:22px;font-weight:800;color:var(--green);letter-spacing:-0.04em;line-height:1;display:block">Uber</span><span style="font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-0.04em;line-height:1;display:block">Dev</span></div><div class="footer-tag">Un parcours, un écosystème.</div></div>
-    <div class="footer-meta">© 2026 · SINCE THE START</div>
+    <div><div class="footer-brand"><span style="font-size:22px;font-weight:800;color:var(--green);letter-spacing:-0.04em;line-height:1;display:block">Uber</span><span style="font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-0.04em;line-height:1;display:block">Dev</span></div><div class="footer-tag">Un parcours, un écosystème.</div></div>
+    <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><div style="font-size:9px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--green)" data-co="tag">Portfolio · Lucas Fernandez</div><div class="footer-meta">© 2026 · SINCE THE START</div></div>
   </div></div></div>
 </section>
 
 <!-- ============ CONTACT ============ -->
 <section class="view" id="view-contact">
   <div style="max-width:720px;margin:0 auto">
-
-    <!-- HEADER -->
     <div style="padding:16px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)">
       <div style="display:flex;align-items:center;gap:12px">
         <button onclick="go('home')" style="background:none;border:none;cursor:pointer;padding:4px"><span class="ms" style="font-size:22px">arrow_back</span></button>
         <span style="font-size:16px;font-weight:800">Contact</span>
       </div>
-      <button style="background:none;border:none;cursor:pointer"><span class="ms" style="font-size:22px">search</span></button>
     </div>
 
-    <!-- PROFILE -->
     <div style="padding:20px 16px;display:flex;align-items:center;justify-content:space-between">
       <div>
         <div style="font-size:22px;font-weight:800;letter-spacing:-0.02em;margin-bottom:4px">Lucas Fernandez</div>
         <div style="font-size:13px;color:var(--muted);font-weight:600">Dev Full Stack · Growth · IA</div>
       </div>
-      <div style="width:56px;height:56px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center;flex-shrink:0">
-        <span style="font-size:20px;font-weight:800;color:#fff">LF</span>
-      </div>
+      <div style="width:56px;height:56px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center;flex-shrink:0"><span style="font-size:20px;font-weight:800;color:#fff">LF</span></div>
     </div>
 
-    <!-- CTA BOOKING -->
     <div style="padding:0 16px 24px">
-      <button onclick="openBooking()" style="width:100%;background:var(--green);color:#fff;padding:16px 20px;border-radius:12px;border:none;font-size:15px;font-weight:800;cursor:pointer;font-family:inherit;display:flex;align-items:center;justify-content:space-between">
-        <div style="display:flex;align-items:center;gap:12px">
-          <span class="ms ms-fill" style="font-size:22px">shopping_cart</span>
-          <span>Ajouter un entretien</span>
-        </div>
+      <button onclick="openBooking()" style="width:100%;background:var(--green);color:#fff;padding:16px 20px;border-radius:14px;border:none;font-size:15px;font-weight:800;cursor:pointer;font-family:inherit;display:flex;align-items:center;justify-content:space-between;box-shadow:0 10px 30px rgba(6,193,103,.25)">
+        <div style="display:flex;align-items:center;gap:12px"><span class="ms ms-fill" style="font-size:22px">shopping_cart</span><span>Ajouter un entretien</span></div>
         <span class="ms" style="font-size:20px">arrow_forward</span>
       </button>
     </div>
 
-    <!-- CONTACTS -->
     <div style="padding:0 16px">
-      <a href="mailto:fernandezlucas.pro@outlook.fr" style="display:flex;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)">
+      <a href="mailto:fernandezlucas.pro@outlook.fr" style="display:flex;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)">
         <span class="ms" style="font-size:22px;color:var(--green)">mail</span>
         <div><div style="font-size:12px;color:var(--muted);font-weight:600;margin-bottom:2px">Email</div><div style="font-size:14px;font-weight:600">fernandezlucas.pro@outlook.fr</div></div>
       </a>
-      <a href="tel:0750983367" style="display:flex;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)">
+      <a href="tel:0750983367" style="display:flex;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)">
         <span class="ms" style="font-size:22px;color:var(--green)">phone</span>
         <div><div style="font-size:12px;color:var(--muted);font-weight:600;margin-bottom:2px">Téléphone</div><div style="font-size:14px;font-weight:600">07 50 98 33 67</div></div>
       </a>
@@ -1136,41 +758,21 @@ a{text-decoration:none;color:inherit}
       </div>
     </div>
 
-    <!-- RESEAUX & INFOS -->
-    <div style="margin:20px 0;background:var(--surface);padding:20px 16px">
-      <div style="font-size:16px;font-weight:800;margin-bottom:16px">Infos</div>
-      <div style="display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line)">
-        <div style="display:flex;align-items:center;gap:12px">
-          <span class="ms" style="font-size:20px">directions_car</span>
-          <span style="font-size:14px;font-weight:600">Permis B · Véhiculé</span>
-        </div>
-      </div>
-      <div style="display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line)">
-        <div style="display:flex;align-items:center;gap:12px">
-          <span class="ms" style="font-size:20px">home_work</span>
-          <span style="font-size:14px;font-weight:600">Remote ou présentiel</span>
-        </div>
-      </div>
-      <div style="display:flex;align-items:center;justify-content:space-between;padding:14px 0">
-        <div style="display:flex;align-items:center;gap:12px">
-          <span class="ms" style="font-size:20px">schedule</span>
-          <span style="font-size:14px;font-weight:600">Disponible rapidement</span>
-        </div>
-      </div>
+    <div class="g-card" style="margin:20px 16px;padding:20px 16px">
+      <div style="font-size:16px;font-weight:800;margin-bottom:6px">Infos</div>
+      <div class="ab-li"><div><span class="ms" style="color:var(--ink)">directions_car</span><span style="font-size:14px;font-weight:600">Permis B · Véhiculé</span></div></div>
+      <div class="ab-li"><div><span class="ms" style="color:var(--ink)">home_work</span><span style="font-size:14px;font-weight:600">Remote ou présentiel</span></div></div>
+      <div class="ab-li" style="border-bottom:none"><div><span class="ms" style="color:var(--ink)">schedule</span><span style="font-size:14px;font-weight:600">Disponible rapidement</span></div></div>
     </div>
 
-    <!-- RETOUR AU MENU -->
     <div style="padding:0 16px 8px">
-      <button onclick="go('work')" style="width:100%;padding:16px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:14px;font-weight:700;color:var(--green);cursor:pointer;font-family:inherit">Retour au menu</button>
+      <button onclick="go('work')" class="glass" style="width:100%;padding:16px;border-radius:12px;font-size:14px;font-weight:700;color:var(--green);cursor:pointer;font-family:inherit">Retour au menu</button>
     </div>
-
-    <!-- VERSION -->
-    <div style="text-align:center;padding:16px;font-size:11px;color:var(--muted-2)">Version 1.0 · Lucas Fernandez Portfolio · Créé pour Unipros</div>
-
+    <div style="text-align:center;padding:16px;font-size:11px;color:var(--muted-2)" data-co="version">Version 2.0 · Lucas Fernandez Portfolio</div>
   </div>
   <div class="wrap"><div class="footer"><div class="footer-grid">
-    <div><div class="footer-brand" style="flex-direction:column;gap:0;align-items:flex-start"><span style="font-size:22px;font-weight:800;color:var(--green);letter-spacing:-0.04em;line-height:1;display:block">Uber</span><span style="font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-0.04em;line-height:1;display:block">Dev</span></div><div class="footer-tag">Réponse sous 24h.</div></div>
-    <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><div style="font-size:9px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--green)">Page éphémère · Créée pour Unipros</div><div class="footer-meta">© 2026 · LET'S TALK</div></div>
+    <div><div class="footer-brand"><span style="font-size:22px;font-weight:800;color:var(--green);letter-spacing:-0.04em;line-height:1;display:block">Uber</span><span style="font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-0.04em;line-height:1;display:block">Dev</span></div><div class="footer-tag">Réponse sous 24h.</div></div>
+    <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><div style="font-size:9px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--green)" data-co="tag">Portfolio · Lucas Fernandez</div><div class="footer-meta">© 2026 · LET'S TALK</div></div>
   </div></div></div>
 </section>
 
@@ -1204,27 +806,8 @@ a{text-decoration:none;color:inherit}
   <button class="tab" data-nav="contact" onclick="go('contact')"><span class="ms">mail</span><span class="tab-lbl">Contact</span></button>
 </nav>
 
-<!-- SKILL MODAL -->
-<div class="modal-overlay" id="modalOverlay" onclick="closeSkill()"></div>
-<div class="skill-sheet" id="skillSheet">
-  <div class="sheet-handle"></div>
-  <div class="sheet-head">
-    <div class="sheet-ic" id="sheetIc"></div>
-    <div class="sheet-title" id="sheetTitle"></div>
-  </div>
-  <div class="sheet-meta" id="sheetMeta"></div>
-  <div class="sheet-bar"><div class="sheet-bar-fill" id="sheetBarFill"></div></div>
-  <div class="sheet-desc" id="sheetDesc"></div>
-  <div class="sheet-sub">Outils & méthodes</div>
-  <div class="sheet-chips" id="sheetChips"></div>
-  <div class="sheet-sub">Le plat fini</div>
-  <div class="sheet-proof" id="sheetProof"></div>
-</div>
-
 <!-- FAB CV -->
-<button class="fab-cv visible" id="fabCv" onclick="go('cv')">
-  <span class="ms ms-fill">badge</span><span>Voir mon CV</span>
-</button>
+<button class="fab-cv visible" id="fabCv" onclick="go('cv')"><span class="ms ms-fill">badge</span><span>Voir mon CV</span></button>
 
 <!-- LDM MODAL -->
 <div class="booking-overlay" id="ldmOverlay" onclick="closeLdm()"></div>
@@ -1232,15 +815,15 @@ a{text-decoration:none;color:inherit}
   <div class="sheet-handle"></div>
   <div style="padding:0 0 8px;display:flex;align-items:center;justify-content:space-between">
     <div>
-      <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--green);margin-bottom:6px">Lettre de motivation · Unipros</div>
+      <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--green);margin-bottom:6px" data-co="ldmTag">Lettre de motivation</div>
       <div style="font-size:22px;font-weight:800;letter-spacing:-0.025em">Lucas Fernandez</div>
     </div>
     <button class="booking-close" onclick="closeLdm()"><span class="ms">close</span></button>
   </div>
   <div style="border-top:1px solid var(--line);padding-top:24px;font-size:15px;color:var(--ink-2);line-height:1.8">
     <p style="margin-bottom:16px"><strong>Objet : Candidature Dev Full Stack · Growth Hacker / AI Builder</strong></p>
-    <p style="margin-bottom:16px">Après plusieurs années à entreprendre en solo — agences, SaaS, marketplaces — je cherche aujourd'hui à m'investir dans un projet sur la durée, avec une vraie équipe.</p>
-    <p style="margin-bottom:16px">Unipros, c'est exactement ce que je cherche. J'ai vu vos deux fiches de poste — Growth Hacker et AI Builder — et je peux couvrir l'une, l'autre, ou les deux. Au quotidien je fais du growth, de l'automatisation, de l'IA et du code. J'ai conçu Huntlist, un logiciel de scraping et prospection outbound automatisée de A à Z, avec agents IA et séquences personnalisées. Venant de l'entrepreneuriat, les journées longues sont une habitude, pas un effort.</p>
+    <p style="margin-bottom:16px">Après plusieurs années à entreprendre en solo — agences, SaaS, marketplaces, sites web — je cherche aujourd'hui à m'investir dans un projet sur la durée, avec une vraie équipe.</p>
+    <p style="margin-bottom:16px"><span data-co="ldmIntro">Une équipe qui construit, qui teste et qui avance vite : c'est exactement ce que je cherche.</span> Je peux intervenir en Growth, en AI Builder ou en Dev Full Stack — l'un, l'autre, ou les trois. Au quotidien je fais du growth, de l'automatisation, de l'IA et du code. J'ai conçu Huntlist, un logiciel de scraping et prospection outbound automatisée de A à Z, avec agents IA et séquences personnalisées. Venant de l'entrepreneuriat, les journées longues sont une habitude, pas un effort.</p>
     <p style="margin-bottom:16px">Mes projets tournent en gérance ou ont été cédés. L'entrepreneuriat solo est une belle école, mais j'ai réalisé que travailler seul n'est pas ce que je préfère. Je serais ravi d'intégrer une vraie équipe, de contribuer à un projet commun et de m'inscrire dans quelque chose qui dure.</p>
     <p style="margin-bottom:24px">Disponible rapidement, motivé, et pas du genre à faire du remplissage.</p>
     <p style="font-weight:700">Lucas Fernandez</p>
@@ -1269,194 +852,161 @@ a{text-decoration:none;color:inherit}
     <div class="b-check"><span class="ms ms-fill">check_circle</span></div>
     <div class="b-success-t">Entretien ajouté au panier !</div>
     <div class="b-success-slot" id="successSlot"></div>
-    <div class="b-success-note">Notification push envoyée !<br>fernandezlucas.pro@outlook.fr · On se parle bientôt.</div>
+    <div class="b-success-note">Notification envoyée à Lucas.<br>fernandezlucas.pro@outlook.fr · On se parle bientôt.</div>
   </div>
 </div>
 
 <script>
+// ===== PERSONNALISATION : ?pour=NomEntreprise =====
+var CO = (new URLSearchParams(location.search).get('pour') || '').trim().slice(0, 40);
+function esc(s){ return s.replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function applyCo(){
+  if(!CO) return;
+  var c = esc(CO);
+  var T = {
+    welcome: 'Le restaurant privatisé pour ' + c + '. Des produits Full Stack &amp; IA livrés chauds.',
+    why: 'Pourquoi <span class="g">' + c + '.</span>',
+    bring: 'Ce que j\'apporte chez ' + c,
+    tag: 'Page éphémère · Créée pour ' + c,
+    pos: 'Mon positionnement · ' + c,
+    quote: ' ' + c + ' coche tout.',
+    ldmTag: 'Lettre de motivation · ' + c,
+    ldmIntro: c + ', c\'est exactement ce que je cherche.',
+    version: 'Version 2.0 · Lucas Fernandez Portfolio · Créé pour ' + c
+  };
+  document.querySelectorAll('[data-co]').forEach(function(el){ var k = el.getAttribute('data-co'); if(T[k]) el.innerHTML = T[k]; });
+  document.title = 'Uber Dev · Lucas Fernandez · pour ' + CO;
+}
+
 // ===== HAMBURGER =====
-function openHam(){
-  document.getElementById('hamOverlay').classList.add('open');
-  document.getElementById('hamPanel').classList.add('open');
-}
-function closeHam(){
-  document.getElementById('hamOverlay').classList.remove('open');
-  document.getElementById('hamPanel').classList.remove('open');
-}
-function hamGo(view){
-  closeHam();
-  go(view);
-  document.querySelectorAll('[data-hamnav]').forEach(function(n){n.classList.toggle('active',n.getAttribute('data-hamnav')===view);});
-}
+function openHam(){ document.getElementById('hamOverlay').classList.add('open'); document.getElementById('hamPanel').classList.add('open'); }
+function closeHam(){ document.getElementById('hamOverlay').classList.remove('open'); document.getElementById('hamPanel').classList.remove('open'); }
+function hamGo(view){ closeHam(); go(view); document.querySelectorAll('[data-hamnav]').forEach(function(n){ n.classList.toggle('active', n.getAttribute('data-hamnav') === view); }); }
 
 // ===== LDM =====
-function openLdm(){
-  document.getElementById("ldmOverlay").classList.add("open");
-  document.getElementById("ldmSheet").classList.add("open");
-}
-function closeLdm(){
-  document.getElementById("ldmOverlay").classList.remove("open");
-  document.getElementById("ldmSheet").classList.remove("open");
-}
+function openLdm(){ document.getElementById('ldmOverlay').classList.add('open'); document.getElementById('ldmSheet').classList.add('open'); }
+function closeLdm(){ document.getElementById('ldmOverlay').classList.remove('open'); document.getElementById('ldmSheet').classList.remove('open'); }
 
-// ===== LDM =====
-function openLdm(){
-  document.getElementById("ldmOverlay").classList.add("open");
-  document.getElementById("ldmSheet").classList.add("open");
+// ===== BOOKING : créneaux calculés à partir d'aujourd'hui =====
+var SLOT_PATTERNS = [['9h00','10h30','16h30'],['9h30','11h00','14h30','17h00'],['10h00','11h30','15h00','17h30'],['9h00','10h30','14h00','16h00'],['9h00','10h00','11h00'],['9h30','10h30','11h30']];
+function buildSlots(){
+  var out = [], d = new Date(); d.setHours(0,0,0,0);
+  while(out.length < 6){
+    d.setDate(d.getDate() + 1);
+    var w = d.getDay(); if(w === 0 || w === 6) continue;
+    var lbl = d.toLocaleDateString('fr-FR', {weekday:'long', day:'numeric', month:'long'});
+    out.push({day: lbl.charAt(0).toUpperCase() + lbl.slice(1), slots: SLOT_PATTERNS[out.length]});
+  }
+  return out;
 }
-function closeLdm(){
-  document.getElementById("ldmOverlay").classList.remove("open");
-  document.getElementById("ldmSheet").classList.remove("open");
-}
-
-// ===== BOOKING =====
-var SLOTS=[
-  {day:'Mardi 9 juin',slots:['9h00','10h30','16h30']},
-  {day:'Mercredi 10 juin',slots:['9h30','11h00','14h30','17h00']},
-  {day:'Jeudi 11 juin',slots:['10h00','11h30','15h00','17h30']},
-  {day:'Vendredi 12 juin',slots:['9h00','10h30','14h00','16h00']},
-  {day:'Lundi 15 juin',slots:['9h00','10h00','11h00']},
-  {day:'Mardi 16 juin',slots:['9h30','10h30','11h30']},
-];
-var selectedSlot=null;
-
+var SLOTS = buildSlots(), selectedSlot = null;
 function openBooking(){
-  renderSlots();
-  selectedSlot=null;
-  var btn=document.getElementById('bookingBtn');
-  btn.className='booking-btn';btn.textContent='Sélectionnez un créneau';
+  renderSlots(); selectedSlot = null;
+  var btn = document.getElementById('bookingBtn'); btn.className = 'booking-btn'; btn.textContent = 'Sélectionnez un créneau';
   document.getElementById('bookingSuccess').classList.remove('show');
-  document.getElementById('bookingContent').style.display='block';
+  document.getElementById('bookingContent').style.display = 'block';
   document.getElementById('bookingOverlay').classList.add('open');
   document.getElementById('bookingSheet').classList.add('open');
 }
-function closeBooking(){
-  document.getElementById('bookingOverlay').classList.remove('open');
-  document.getElementById('bookingSheet').classList.remove('open');
-}
+function closeBooking(){ document.getElementById('bookingOverlay').classList.remove('open'); document.getElementById('bookingSheet').classList.remove('open'); }
 function renderSlots(){
-  document.getElementById('slotGroups').innerHTML=SLOTS.map(function(g){
-    return '<div class="slot-group"><div class="slot-day">'+g.day+'</div><div class="slot-pills">'+
-      g.slots.map(function(s){
-        return '<div class="slot-pill" onclick="selectSlot(this,\''+g.day+' à '+s+'\')">'+s+'</div>';
-      }).join('')+'</div></div>';
+  document.getElementById('slotGroups').innerHTML = SLOTS.map(function(g){
+    return '<div class="slot-group"><div class="slot-day">' + g.day + '</div><div class="slot-pills">' +
+      g.slots.map(function(s){ return '<div class="slot-pill" data-l="' + g.day + ' à ' + s + '">' + s + '</div>'; }).join('') + '</div></div>';
   }).join('');
 }
-function selectSlot(el,label){
-  document.querySelectorAll('.slot-pill').forEach(function(p){p.classList.remove('selected');});
-  el.classList.add('selected');
-  selectedSlot=label;
-  var btn=document.getElementById('bookingBtn');
-  btn.className='booking-btn ready';
-  btn.textContent='Confirmer — '+label;
+document.addEventListener('click', function(e){ var p = e.target.closest('.slot-pill'); if(p) selectSlot(p, p.getAttribute('data-l')); });
+function selectSlot(el, label){
+  document.querySelectorAll('.slot-pill').forEach(function(p){ p.classList.remove('selected'); });
+  el.classList.add('selected'); selectedSlot = label;
+  var btn = document.getElementById('bookingBtn'); btn.className = 'booking-btn ready'; btn.textContent = 'Confirmer — ' + label;
 }
 function confirmBooking(){
-  if(!selectedSlot)return;
-  document.getElementById('bookingContent').style.display='none';
-  document.getElementById('successSlot').textContent=selectedSlot;
+  if(!selectedSlot) return;
+  document.getElementById('bookingContent').style.display = 'none';
+  document.getElementById('successSlot').textContent = selectedSlot;
   document.getElementById('bookingSuccess').classList.add('show');
-  fetch('https://ntfy.sh/unipros-lucas-rdv',{
-    method:'POST',
-    headers:{'Title':'Entretien confirmé !','Priority':'urgent','Tags':'calendar'},
-    body:'Créneau choisi : '+selectedSlot+'\nPortfolio Uber Dev.'
+  fetch('https://ntfy.sh/unipros-lucas-rdv', {
+    method: 'POST',
+    headers: {'Title': 'Entretien confirme !', 'Priority': 'urgent', 'Tags': 'calendar'},
+    body: 'Créneau choisi : ' + selectedSlot + (CO ? '\nEntreprise : ' + CO : '') + '\nPortfolio Uber Dev.'
   }).catch(function(){});
 }
 
-// ===== SKILLS =====
-var SKILLS=[
-  {id:'growth',label:'Growth',icon:'trending_up',color:'#06c167',grad:'#06c167',level:92,
-   desc:"Acquisition organique et payante, funnels de conversion, rétention. Je construis les canaux qui font rentrer des clients — puis je les automatise.",
-   tools:['SEO programmatique','Cold email','Funnels','TikTok / UGC','Landing pages'],
-   proof:'153+ pages comparatives SEO générées et importées sur pickle-ball.fr. Campagnes cold email automatisées via Huntlist.'},
-  {id:'ia',label:'IA & Auto',icon:'neurology',color:'#3b82f6',grad:'#111111',level:90,
-   desc:"Prompt engineering, agents IA, pipelines d'automatisation. Je construis des outils IA qui remplacent des tâches manuelles à grande échelle.",
-   tools:['Claude / Anthropic API','Prompt engineering','Agents & pipelines','Génération de contenu','Scraping'],
-   proof:'Huntlist : emails générés par IA, pilote auto, objection handling live. ShopForge : pipeline Anthropic + Shopify.'},
-  {id:'build',label:'Build',icon:'code',color:'#8b5cf6',grad:'#e2e2e2',level:95,
-   desc:"Du design system au déploiement en prod, en solo. Je construis vite et bien, avec une obsession pour l'UX et la performance.",
-   tools:['HTML / CSS / JS','Supabase','Vercel','GitHub','Mobile-first','Design systems'],
-   proof:'6 produits complets livrés en solo, de zéro jusqu\'en production.'},
-  {id:'seo',label:'SEO',icon:'travel_explore',color:'#f59e0b',grad:'#06c167',level:88,
-   desc:"Stratégie de contenu longue traîne et SEO programmatique à grande échelle. Je génère du trafic qualifié sans budget publicitaire.",
-   tools:['SEO programmatique','Matrixify','Shopify SEO','Articles comparatifs'],
-   proof:'153+ articles comparatifs générés pour pickle-ball.fr. Stratégie SEO sur batterie-externeshop.fr.'},
-  {id:'vente',label:'Vente',icon:'handshake',color:'#ef4444',grad:'#111111',level:85,
-   desc:"Vente B2B terrain et téléphone, pitch, gestion des objections, closing. Je vends autant que je code.",
-   tools:['Pitch deck','Cold call','RDV B2B','Négociation','SIRET / Pro'],
-   proof:'Commercial salarié en rénovation énergétique. Pitchs municipaux au Grand Avignon pour Cœur de Ville.'},
-  {id:'saas',label:'SaaS',icon:'dns',color:'#06b6d4',grad:'#ffffff',level:93,
-   desc:"Conception, roadmap, go-to-market et croissance de produits SaaS B2B. Du problème à la first sale, bootstrappé.",
-   tools:['Product roadmap','Onboarding','Abonnements récurrents','Stripe / Mollie'],
-   proof:'Stacker, Huntlist, Cœur de Ville — 3 SaaS en production, 100% bootstrappés.'},
-  {id:'data',label:'Data',icon:'bar_chart',color:'#10b981',grad:'#06c167',level:80,
-   desc:"Agrégation multi-sources, dashboards de performance, analyse de données en temps réel.",
-   tools:['Supabase / PostgreSQL','INSEE / BODACC','Google Maps API','DVF','Analytics'],
-   proof:'Huntlist : agrégation Google Maps + INSEE + BODACC + DVF en temps réel pour qualifier les prospects.'},
-  {id:'produit',label:'Produit',icon:'widgets',color:'#f97316',grad:'#111111',level:94,
-   desc:"Vision produit, UX/UI, design system from scratch. Je livre des interfaces qui convertissent et dont les utilisateurs ne veulent plus partir.",
-   tools:['Design system','Tailwind','Material Symbols','Mobile-first','UX'],
-   proof:'9+ design systems construits en solo. Ce portfolio en est la preuve.'}
+// ===== STACK (données) =====
+var FOCUS = [['Growth & acquisition',85],['IA & automatisation',80],['Développement Full Stack',75],['Interfaces & UX',70]];
+var STACK = [
+  ['trending_up','Growth','Growth & Performance',['A/B Testing','Funnels','Cold email','SEO programmatique','Landing pages','Analytics']],
+  ['neurology','IA','IA & Automatisation',['Claude / Anthropic API','Prompt engineering','Agents','Scraping','Workflows automatisés']],
+  ['code','Build','Build (Full Stack)',['HTML/JS','Supabase','Vercel','GitHub','Design systems','APIs REST']],
+  ['search','SEO','SEO Expertises',['Matrixify','Shopify SEO','Long-tail strategy','Contenu programmatique']],
+  ['contacts','CRM','CRM & Outreach',['HubSpot','Notion','Airtable','Zapier']],
+  ['bar_chart','Data','Data & Analytics',['Google Analytics','Search Console','Metabase','PostgreSQL']]
 ];
-
-function renderSkills(){
-  var el=document.getElementById('skillGrid');if(!el)return;
-  el.innerHTML=SKILLS.map(function(s){
-    var isLight=(s.grad==='#ffffff'||s.grad==='#e2e2e2');
-    var tc=isLight?'rgba(15,15,15,0.88)':'rgba(255,255,255,0.92)';
-    var tcs=isLight?'rgba(15,15,15,0.6)':'rgba(255,255,255,0.8)';
-    var border=s.grad==='#ffffff'?'border:1.5px solid #ddd;':'';
-    return '<div class="skill-tile" style="background:'+s.grad+';'+border+'" onclick="openSkill(\''+s.id+'\')">'+
-      '<span class="ms ms-fill" style="color:'+tc+'">'+s.icon+'</span>'+
-      '<span class="skill-lbl" style="color:'+tcs+'">'+s.label+'</span>'+
-    '</div>';
+function renderStack(){
+  document.getElementById('focusList').innerHTML = FOCUS.map(function(f){
+    return '<div><div style="display:flex;justify-content:space-between;margin-bottom:6px"><span style="font-size:13px;font-weight:600">' + f[0] + '</span><span style="font-size:13px;font-weight:700;color:var(--green)">' + f[1] + '%</span></div>' +
+      '<div style="height:5px;background:rgba(0,0,0,.07);border-radius:99px;overflow:hidden"><div class="focus-fill" data-pct="' + f[1] + '"></div></div></div>';
+  }).join('');
+  document.getElementById('techIcons').innerHTML = STACK.map(function(s){ return '<div class="tech-ic"><div class="glass"><span class="ms" style="font-size:20px">' + s[0] + '</span></div><span class="l">' + s[1] + '</span></div>'; }).join('');
+  document.getElementById('stackGroups').innerHTML = STACK.map(function(s, i){
+    return (i ? '<div class="st-sep"></div>' : '') + '<div class="st-group"><h4><span class="ms">' + s[0] + '</span>' + s[2] + '</h4><div class="st-chips">' + s[3].map(function(c){ return '<span class="pill">' + c + '</span>'; }).join('') + '</div></div>';
   }).join('');
 }
 
-function openSkill(id){
-  var s=SKILLS.find(function(x){return x.id===id;});if(!s)return;
-  var ic=document.getElementById('sheetIc');
-  ic.innerHTML='<span class="ms ms-fill" style="font-size:28px;color:#fff">'+s.icon+'</span>';
-  ic.style.background=s.color;
-  document.getElementById('sheetTitle').textContent=s.label;
-  document.getElementById('sheetMeta').textContent='Niveau de maîtrise · '+s.level+'%';
-  var fill=document.getElementById('sheetBarFill');
-  fill.style.width='0%';fill.style.background=s.color;
-  document.getElementById('sheetDesc').textContent=s.desc;
-  document.getElementById('sheetChips').innerHTML=s.tools.map(function(t){return '<span class="chip">'+t+'</span>';}).join('');
-  document.getElementById('sheetProof').textContent=s.proof;
-  document.getElementById('modalOverlay').classList.add('open');
-  document.getElementById('skillSheet').classList.add('open');
-  setTimeout(function(){fill.style.width=s.level+'%';},120);
+// ===== CV (données) =====
+var CV = [
+  ['Ventoux Motors','Refonte du site d\'un garage automobile premium (Carpentras · Avignon) : 121 annonces, recherche en langage naturel, fiche véhicule guidée, reprise et financement en direct.',[['Site web'],['Motion'],['Client','mg']],'2026'],
+  ['Stacker · Stacker Pro','Marketplace B2B connectant entreprises et commerciaux indépendants. Dashboards premium, achat de RDV qualifiés.',[['Marketplace'],['SaaS B2B'],['Gérance','mg']],'2026 - Présent'],
+  ['Huntlist','SaaS de prospection B2B piloté par IA. Emails auto, pilote auto, gestion d\'objections live.',[['IA'],['Anthropic'],['Vendu','sold']],'2025 - 2026'],
+  ['Cœur de Ville · InRoom','Civic Tech & Hôtellerie. App multi-villes, AR, gamification, fidélité.',[['Civic Tech'],['AR'],['Gérance','mg']],'2025 - 2026'],
+  ['Commercial Terrain','Prospection et vente face-à-face dans la rénovation énergétique. Closing haute pression.',[['Vente'],['Closing'],['Salarié','sal']],'2022 - 2025'],
+  ['Alma · Seoia','Agence Web & SEO. Acquisition organique, SEO programmatique.',[['SEO'],['Web'],['Gérance','mg']],'2022 - Présent'],
+  ['Forge SEO','Logiciel d\'automatisation SEO développé en interne. Génération programmatique de pages, stratégie longue traîne. A contribué à générer 1M€ de CA via le SEO seul.',[['SEO'],['Automatisation'],['Interne','mg']],'2021'],
+  ['E-commerces','Shopify, Dropshipping & Marques propres. Gestion catalogue 230+ SKUs. Code + Shopify API.',[['Shopify'],['E-com']],'2021 - 2023'],
+  ['Carreleur','Pose de carrelage en Suisse. Rigueur technique et discipline de chantier.',[['Artisanat'],['Suisse'],['Salarié','sal']],'2018 - 2020'],
+  ['Conducteur · Baladine','Transport de personnes à Avignon. Service client et ponctualité.',[['Transport'],['Avignon'],['Salarié','sal']],'2017 - 2018']
+];
+function renderCv(){
+  document.getElementById('cvTimeline').innerHTML = CV.map(function(e, i){
+    return '<div style="position:relative;display:flex;justify-content:' + (i % 2 ? 'flex-end' : 'flex-start') + '"><div class="tl-dot"></div>' +
+      '<div class="tl-card g-card"><div class="t">' + e[0] + '</div><p>' + e[1] + '</p><div class="tg">' + e[2].map(function(t){ return '<span class="' + (t[1] || '') + '">' + t[0] + '</span>'; }).join('') + '</div><div class="d">' + e[3] + '</div></div></div>';
+  }).join('');
 }
 
-function closeSkill(){
-  document.getElementById('modalOverlay').classList.remove('open');
-  document.getElementById('skillSheet').classList.remove('open');
-}
-
-// ===== DATA =====
-var PROJECTS=[
-  {id:'stacker',cat:'marketplace',url:'https://stacker-topaz.vercel.app/',url:'https://stacker-topaz.vercel.app/',title:'Stacker',grad:'linear-gradient(135deg,#b52330,#5a1018)',logo:'<span style="font-size:clamp(40px,6vw,68px);font-weight:800;color:#fff;letter-spacing:-0.04em">Stack<span style="color:rgba(255,255,255,0.5)">er</span></span>',
+// ===== PROJETS =====
+var PROJECTS = [
+  {id:'ventoux',cat:'web',url:'ventoux.html',title:'Ventoux Motors',grad:'radial-gradient(120% 120% at 70% 10%,#3a2f1d 0%,#121110 55%,#070707 100%)',
+   logo:'<div style="text-align:center"><div style="font-size:clamp(26px,4.4vw,40px);font-weight:800;color:#fff;letter-spacing:-0.03em;line-height:1;font-style:italic">VENTOUX <span style="color:#E5CDA4">MOTORS</span></div><div style="font-size:9px;font-weight:700;color:rgba(229,205,164,0.7);letter-spacing:3px;margin-top:10px">CARPENTRAS · AVIGNON</div></div>',
+   logoSmall:'<span style="font-size:15px;font-weight:800;color:#E5CDA4;font-style:italic;letter-spacing:-0.02em">VM</span>',
+   rating:'5.0',meta:'Site web · Automobile',promo:'Nouveau',tags:['Refonte','Motion design','Vanilla JS'],
+   desc:"Proposition de refonte du site d'un garage de véhicules premium, avec deux agences à Carpentras et Avignon. Ouverture animée et vidéo du Mont Ventoux, 121 annonces intégrées avec filtres en direct, recherche en langage naturel (« SUV hybride à moins de 35 000 € »), fiche véhicule guidée façon Apple, estimation de reprise instantanée, simulateur de financement, réservation avec acompte, favoris et comparateur. Une seule page, sans framework, pensée mobile d'abord.",
+   stats:[['121','Annonces intégrées'],['2','Agences'],['0','Framework']],
+   feats:[['manage_search','Recherche en langage naturel','Le visiteur décrit la voiture qu\'il cherche avec ses mots, le site remplit les filtres et affiche les résultats.'],['directions_car','Fiche véhicule guidée','Navigation par onglets, équipements classés par catégorie, prix bien placé, reprise déduite et mensualité recalculée.'],['animation','Transitions fluides','La photo passe de la carte à la fiche, rideau entre les pages, micro-animations de confirmation partout.']]},
+  {id:'stacker',cat:'marketplace',url:'https://stacker-topaz.vercel.app/',title:'Stacker',grad:'linear-gradient(135deg,#b52330,#5a1018)',logo:'<span style="font-size:clamp(40px,6vw,68px);font-weight:800;color:#fff;letter-spacing:-0.04em">Stack<span style="color:rgba(255,255,255,0.5)">er</span></span>',
+   logoSmall:'<span style="font-size:22px;font-weight:800;color:#fff;letter-spacing:-0.04em">St.</span>',
    rating:'5.0',meta:'Marketplace · SaaS',promo:'Produit phare',tags:['Marketplace','Supabase','Commission'],
    desc:"Une marketplace qui connecte les entreprises à un réseau de commerciaux indépendants. Les Stackers prennent des missions, vendent sous la marque du client, et touchent une commission. Modèle take-and-go, zéro friction, mes propres SaaS servent de premières missions.",
    stats:[['25%','Commission unifiée'],['13+','Produits catalogue'],['0','Friction onboarding']],
    feats:[['hub','Take-and-go','Le commercial voit une mission, lit un pitch de 30s, appelle sous la marque de l\'entreprise, conclut.'],['groups','Réseau scalable','Chaque produit du catalogue devient une mission disponible pour tout le réseau.'],['payments','Commission claire','25% unifié, statut apporteur d\'affaires, aucun SIRET requis pour démarrer.']]},
   {id:'stackerpro',cat:'saas',title:'StackerPro',grad:'linear-gradient(135deg,#0d0d0d,#2a2a2a)',logo:'<span style="font-size:clamp(30px,4.5vw,48px);font-weight:800;color:#fff;letter-spacing:-0.03em">Stacker<span style="color:#e8323f"> Pro</span></span>',
-   rating:'5.0',meta:'B2B · Dashboard',promo:'Nouveau',tags:['B2B','Dashboard','Payments'],
+   rating:'5.0',meta:'B2B · Dashboard',promo:'',tags:['B2B','Dashboard','Payments'],
    desc:"La plateforme B2B de Stacker. Les entreprises achètent des RDV qualifiés, lancent des campagnes UGC, ou déploient une force de vente à la performance. Calculateurs live, abonnements récurrents, onboardings premium, modal de recharge de crédits.",
    stats:[['3','Modules B2B'],['0€','Si 0 résultat'],['48h','Premiers RDV']],
    feats:[['event_available','RDV qualifiés','Carte de France interactive, achat à l\'unité ou en abonnement récurrent avec remises par paliers.'],['videocam','Campagnes UGC','Configurateur de vidéos style Meta Ads, créateurs vérifiés, preuve de publication.'],['campaign','Force de vente','Déployez une équipe de closers à la performance, vous fixez la commission, 0 coût fixe.']]},
-  {id:'coeurdeville',cat:'civic',url:'https://coeur-de-ville.vercel.app/',url:'https://coeur-de-ville.vercel.app/',title:'Cœur de Ville',grad:'linear-gradient(135deg,#2c4a3e,#14241d)',logo:'<div style="text-align:center"><div style="font-size:28px;font-weight:800;color:#fff;letter-spacing:-0.02em;line-height:1.2">Cœur de Ville</div><div style="font-size:8px;font-weight:600;color:rgba(255,255,255,0.45);letter-spacing:2.5px;margin-top:8px">PATRIMOINE &amp; DÉCOUVERTE</div></div>',
+  {id:'coeurdeville',cat:'civic',url:'https://coeur-de-ville.vercel.app/',title:'Cœur de Ville',grad:'linear-gradient(135deg,#2c4a3e,#14241d)',logo:'<div style="text-align:center"><div style="font-size:28px;font-weight:800;color:#fff;letter-spacing:-0.02em;line-height:1.2">Cœur de Ville</div><div style="font-size:8px;font-weight:600;color:rgba(255,255,255,0.45);letter-spacing:2.5px;margin-top:8px">PATRIMOINE &amp; DÉCOUVERTE</div></div>',
    rating:'4.9',meta:'Civic Tech · Multi-villes',promo:'×16 ROI',tags:['Civic Tech','Gamification','Multi-villes'],
    desc:"Une application qui anime le commerce local des municipalités. Fiches commerçants vérifiées, quiz et mini-jeux, programme de fidélité. Déployée pour plusieurs villes du Gard et du Vaucluse, en déploiement au Grand Avignon.",
    stats:[['×16','ROI estimé'],['4','Villes déployées'],['5','Mini-jeux']],
    feats:[['storefront','Fiches commerçants','Profils de vrais commerces locaux avec données vérifiées, photos et infos pratiques.'],['sports_esports','Mini-jeux','Quiz, Photo Mystère, Mots Mêlés et plus, avec points de fidélité synchronisés.'],['location_city','Multi-villes','Architecture scalable : chaque ville a son espace, géré depuis une base commune.']]},
-  {id:'huntlist',cat:'saas',url:'https://www.huntlist.fr/alma-plus-landing.html',url:'https://www.huntlist.fr/alma-plus-landing.html',title:'Huntlist',grad:'#ffffff',logoSmall:'<div style="width:54px;height:54px;background:#3b82f6;border-radius:13px;display:flex;align-items:center;justify-content:center"><span class="ms ms-fill" style="font-size:28px;color:#fff">keyboard_double_arrow_right</span></div>',logo:'<div style="display:flex;align-items:center;gap:14px"><div style="width:54px;height:54px;background:#3b82f6;border-radius:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0"><span class="ms ms-fill" style="font-size:30px;color:#fff">keyboard_double_arrow_right</span></div><span style="font-size:28px;font-weight:700;color:#111;letter-spacing:-0.02em">huntlist.</span></div>',
+  {id:'huntlist',cat:'saas',url:'https://www.huntlist.fr/alma-plus-landing.html',title:'Huntlist',grad:'#ffffff',
+   logoSmall:'<div style="width:80px;height:80px;background:#3b82f6;border-radius:14px;display:flex;align-items:center;justify-content:center"><span class="ms ms-fill" style="font-size:32px;color:#fff">keyboard_double_arrow_right</span></div>',
+   logo:'<div style="display:flex;align-items:center;gap:14px"><div style="width:54px;height:54px;background:#3b82f6;border-radius:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0"><span class="ms ms-fill" style="font-size:30px;color:#fff">keyboard_double_arrow_right</span></div><span style="font-size:28px;font-weight:700;color:#111;letter-spacing:-0.02em">huntlist.</span></div>',
    rating:'4.8',meta:'SaaS · Prospection automatisée',promo:'IA · Autopilot',tags:['IA','Autopilot','Gmail OAuth'],
    desc:"Un SaaS de prospection B2B piloté par IA, clé en main. Agrégation multi-sources (Google Maps, INSEE, BODACC), emails générés par IA et envoyés depuis le vrai Gmail du client via OAuth, pilote automatique et call tracker avec gestion d'objections en direct. Le client ne configure rien.",
    stats:[['19€','À partir de /mois'],['0','Config client'],['100%','Piloté par IA']],
    feats:[['auto_awesome','Emails générés par IA','Chaque email est rédigé par l\'IA selon le prospect — personnalisation à grande échelle, envoyé depuis le vrai compte Gmail pour une délivrabilité maximale.'],['smart_toy','Pilote automatique','Détection des prospects, prise de contact et relances tournent en autopilot. Le commercial se concentre sur les RDV chauds.'],['support_agent','Objection handling live','Pendant l\'appel, l\'IA suggère la réponse à chaque objection en temps réel.']]},
-  {id:'inroom',cat:'mobile',url:'https://in-room-xi.vercel.app/',url:'https://in-room-xi.vercel.app/',title:'InRoom',grad:'linear-gradient(135deg,#b52330,#1b1c1c)',logo:'<div style="display:flex;align-items:center;gap:2px"><span style="font-size:38px;font-weight:700;color:#fff;letter-spacing:-0.03em;line-height:1">InRoom</span><span style="font-size:38px;font-weight:700;color:#e84545;line-height:1">•</span></div>',
+  {id:'inroom',cat:'mobile',url:'https://in-room-xi.vercel.app/',title:'InRoom',grad:'linear-gradient(135deg,#b52330,#1b1c1c)',logo:'<div style="display:flex;align-items:center;gap:2px"><span style="font-size:38px;font-weight:700;color:#fff;letter-spacing:-0.03em;line-height:1">InRoom</span><span style="font-size:38px;font-weight:700;color:#e84545;line-height:1">•</span></div>',
    rating:'4.9',meta:'Mobile · Hôtellerie',promo:'Premium',tags:['Mobile','Concierge','Temps réel'],
    desc:"Un concierge digital premium pour l'hôtellerie. Marketplace de prestataires, disponibilités en temps réel, météo intégrée, réservations. Avec dashboards staff et prestataires. Pensé mobile-first pour une expérience client haut de gamme.",
    stats:[['3','Interfaces dédiées'],['Live','Disponibilités'],['24/7','Concierge']],
@@ -1466,181 +1016,143 @@ var PROJECTS=[
    desc:"Logiciel d'automatisation SEO développé en interne. Génération programmatique de pages, import Matrixify, gestion catalogue multi-SKUs, stratégie longue traîne à grande échelle. A permis d'atteindre 1M€ de CA via le SEO seul.",
    stats:[['1M€','CA généré'],['153+','Pages générées'],['100%','Organique']],
    feats:[['trending_up','SEO programmatique','Génération automatique de pages comparatives et longue traîne à grande échelle.'],['auto_awesome','Import automatisé','Pipeline Matrixify pour gérer des catalogues de 230+ SKUs sans intervention manuelle.'],['bar_chart','Résultats mesurables','1M€ de CA généré via trafic organique seul, zéro budget publicitaire.']]},
-  {id:'alma',cat:'saas',title:'Alma · Seoia',grad:'linear-gradient(135deg,#1f1f1f,#444)',logo:'<span style="font-size:clamp(32px,5vw,52px);font-weight:800;color:#fff;letter-spacing:-0.03em">Alma<span style="color:#888">+</span></span>',
+  {id:'alma',cat:'web',title:'Alma · Seoia',grad:'linear-gradient(135deg,#1f1f1f,#444)',logo:'<span style="font-size:clamp(32px,5vw,52px);font-weight:800;color:#fff;letter-spacing:-0.03em">Alma<span style="color:#888">+</span></span>',
    rating:'5.0',meta:'Agences · Cash-flow',promo:'Le moteur',tags:['Agence','SEO','Web'],
    desc:"Les deux agences qui font tourner la machine. Alma Company (web) et Seoia Partners (SEO) génèrent le cash-flow qui finance les ventures produit. Plateforme Electron pour clients, apps métier sur-mesure, gestion e-commerce.",
    stats:[['2','Agences actives'],['∞','Projets clients'],['100%','Bootstrappé']],
    feats:[['web','Agence web','Sites, applications et plateformes sur-mesure pour les clients d\'Alma Company.'],['trending_up','Agence SEO','Référencement et acquisition organique via Seoia Partners.'],['savings','Le moteur','Le cash-flow des agences finance entièrement les ventures produit — zéro levée.']]}
 ];
 
-// ===== RENDER CARDS =====
+// ===== CARTES =====
 function cardHTML(p){
-  return '<div class="card" onclick="openDetail(\''+p.id+'\')">'+
-    '<div class="card-imgwrap"><div class="card-img" style="background:'+p.grad+'">'+p.logo+'</div>'+
-    '<div class="card-badge">'+p.meta.split(' · ')[0]+'</div>'+
-    '<div class="card-fav"><span class="ms">favorite</span></div>'+
-    (p.promo?'<div class="card-promo">'+p.promo+'</div>':'')+'</div>'+
-    '<div class="card-head"><div class="card-title">'+p.title+'</div>'+
-    '<div class="card-rating"><span class="ms">star</span><span>'+p.rating+'</span></div></div>'+
-    '<div class="card-meta">'+p.meta+'</div>'+
-    '<div class="card-tags">'+p.tags.map(function(t){return '<span class="card-tag">'+t+'</span>';}).join('')+'</div>'+
+  return '<div class="card reveal" onclick="openDetail(\'' + p.id + '\')">' +
+    '<div class="card-imgwrap"><div class="card-img" style="background:' + p.grad + '">' + p.logo + '</div>' +
+    '<div class="card-badge">' + p.meta.split(' · ')[0] + '</div>' +
+    '<div class="card-fav"><span class="ms">favorite</span></div>' +
+    (p.promo ? '<div class="card-promo">' + p.promo + '</div>' : '') + '</div>' +
+    '<div class="card-head"><div class="card-title">' + p.title + '</div>' +
+    '<div class="card-rating"><span class="ms">star</span><span>' + p.rating + '</span></div></div>' +
+    '<div class="card-meta">' + p.meta + '</div>' +
+    '<div class="card-tags">' + p.tags.map(function(t){ return '<span class="card-tag">' + t + '</span>'; }).join('') + '</div>' +
   '</div>';
 }
+function byId(id){ return PROJECTS.find(function(x){ return x.id === id; }); }
 function renderHome(){
-  var order=['inroom','coeurdeville','huntlist','stacker'];
-  var sorted=PROJECTS.slice().sort(function(a,b){
-    var ia=order.indexOf(a.id),ib=order.indexOf(b.id);
-    if(ia===-1)ia=99;if(ib===-1)ib=99;
-    return ia-ib;
-  });
-  // Sélection du Chef — cards horizontales (InRoom + CdV)
-  var chefCards=sorted.filter(function(p){return p.id!=='huntlist'&&p.id!=='stacker';});
-  var el=document.getElementById('homeCardsNew');
-  if(el)el.innerHTML=chefCards.map(function(p){
-    return '<div style="min-width:260px;flex-shrink:0;cursor:pointer" onclick="openDetail(\''+p.id+'\')">'+
-      '<div style="position:relative;width:260px;height:160px;border-radius:12px;overflow:hidden;margin-bottom:10px;background:'+p.grad+'">'+
-      '<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><div style="transform:scale(0.6);transform-origin:center">'+p.logo+'</div></div>'+
-      '<div style="position:absolute;top:10px;right:10px;width:28px;height:28px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:16px">favorite</span></div>'+
-      (p.promo?'<div style="position:absolute;bottom:10px;left:10px;background:var(--green);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:99px;text-transform:uppercase;letter-spacing:0.05em">'+p.promo+'</div>':'')+
-      '</div>'+
-      '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:2px">'+
-      '<div style="font-size:14px;font-weight:700">'+p.title+'</div>'+
-      '<div style="background:var(--surface-2);padding:2px 8px;border-radius:99px;display:flex;align-items:center;gap:3px"><span style="font-size:12px;font-weight:700">'+p.rating+'</span><span class="ms" style="font-size:12px;color:var(--green)">star</span></div>'+
-      '</div>'+
-      '<div style="font-size:12px;color:var(--muted)">'+p.meta+'</div>'+
-    '</div>';
+  // Sélection du Chef
+  var chef = ['inroom','coeurdeville','stacker','forgeseo'].map(byId);
+  document.getElementById('homeCardsNew').innerHTML = chef.map(function(p){
+    return '<div style="min-width:260px;flex-shrink:0;cursor:pointer" onclick="openDetail(\'' + p.id + '\')">' +
+      '<div style="position:relative;width:260px;height:160px;border-radius:14px;overflow:hidden;margin-bottom:10px;background:' + p.grad + ';border:1px solid var(--line)">' +
+      '<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><div style="transform:scale(0.6);transform-origin:center">' + p.logo + '</div></div>' +
+      '<div class="g-pill" style="position:absolute;top:10px;right:10px;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center"><span class="ms" style="font-size:16px">favorite</span></div>' +
+      (p.promo ? '<div class="card-promo" style="bottom:10px;left:10px;font-size:10px;padding:4px 10px;text-transform:uppercase;letter-spacing:0.05em">' + p.promo + '</div>' : '') +
+      '</div>' +
+      '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:2px">' +
+      '<div style="font-size:14px;font-weight:700">' + p.title + '</div>' +
+      '<div style="background:var(--surface-2);padding:2px 8px;border-radius:99px;display:flex;align-items:center;gap:3px"><span style="font-size:12px;font-weight:700">' + p.rating + '</span><span class="ms" style="font-size:12px;color:var(--green)">star</span></div>' +
+      '</div><div style="font-size:12px;color:var(--muted)">' + p.meta + '</div></div>';
   }).join('');
-
-  // Nouveautés — Huntlist + Stacker uniquement
-  var novelLogos={'huntlist':'<div style="width:80px;height:80px;background:#3b82f6;border-radius:14px;display:flex;align-items:center;justify-content:center"><span class="ms ms-fill" style="font-size:32px;color:#fff">keyboard_double_arrow_right</span></div>','stacker':'<span style="font-size:22px;font-weight:800;color:#fff;letter-spacing:-0.04em">St.</span>'};
-  var listCards=sorted.slice(2,4);
-  var el2=document.getElementById('homeListNew');
-  if(el2)el2.innerHTML=listCards.map(function(p){
-    return '<div style="display:flex;align-items:center;gap:14px;cursor:pointer;padding:12px 0;border-bottom:1px solid var(--line)" onclick="openDetail(\'' + p.id + '\')">'+
-      '<div style="width:80px;height:80px;border-radius:14px;flex-shrink:0;background:'+p.grad+';display:flex;align-items:center;justify-content:center;border:1px solid var(--line)">'+(novelLogos[p.id]||'')+'</div>'+
-      '<div style="flex:1">'+
-        '<div style="display:flex;align-items:flex-start;justify-content:space-between">'+
-          '<div style="font-size:14px;font-weight:700">'+p.title+'</div>'+
-          '<span class="ms" style="font-size:16px;color:var(--muted)">more_horiz</span>'+
-        '</div>'+
-        '<div style="display:flex;align-items:center;gap:6px;margin-top:4px">'+
-          '<span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">'+p.tags[0]+'</span>'+
-          '<span style="font-size:12px;color:var(--muted)">'+p.meta+'</span>'+
-        '</div>'+
-        '<div style="font-size:12px;color:var(--muted);margin-top:3px">'+p.rating+' · '+p.meta.split(' · ')[0]+'</div>'+
-      '</div>'+
-    '</div>';
+  // Nouveautés
+  var news = ['ventoux','huntlist','stacker'].map(byId);
+  document.getElementById('homeListNew').innerHTML = news.map(function(p){
+    var isNew = p.id === 'ventoux';
+    return '<div style="display:flex;align-items:center;gap:14px;cursor:pointer;padding:12px 0;border-bottom:1px solid var(--line)" onclick="openDetail(\'' + p.id + '\')">' +
+      '<div style="width:80px;height:80px;border-radius:14px;flex-shrink:0;background:' + p.grad + ';display:flex;align-items:center;justify-content:center;border:1px solid var(--line);overflow:hidden">' + (p.logoSmall || '') + '</div>' +
+      '<div style="flex:1;min-width:0">' +
+        '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px">' +
+          '<div style="font-size:14px;font-weight:700">' + p.title + (isNew ? ' <span style="margin-left:6px;background:var(--green);color:#fff;font-size:10px;font-weight:800;padding:2px 7px;border-radius:99px;vertical-align:2px">NOUVEAU</span>' : '') + '</div>' +
+          '<span class="ms" style="font-size:16px;color:var(--muted)">more_horiz</span>' +
+        '</div>' +
+        '<div style="display:flex;align-items:center;gap:6px;margin-top:4px">' +
+          '<span style="background:var(--surface-2);padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700">' + p.tags[0] + '</span>' +
+          '<span style="font-size:12px;color:var(--muted)">' + p.meta + '</span>' +
+        '</div>' +
+        '<div style="font-size:12px;color:var(--muted);margin-top:3px">' + p.rating + ' · ' + p.meta.split(' · ')[0] + '</div>' +
+      '</div></div>';
   }).join('');
 }
+var WORK_ORDER = ['ventoux','inroom','coeurdeville','huntlist','stacker','stackerpro','forgeseo','alma'];
 function renderWork(filter){
-  var base=filter&&filter!=='all'?PROJECTS.filter(function(p){return p.cat===filter;}):PROJECTS;
-  var workOrder=['inroom','coeurdeville','huntlist','stacker','stackerpro','alma'];
-  var list=base.slice().sort(function(a,b){var ia=workOrder.indexOf(a.id),ib=workOrder.indexOf(b.id);if(ia===-1)ia=99;if(ib===-1)ib=99;return ia-ib;});
-  document.getElementById('workCards').innerHTML=list.map(cardHTML).join('');
-  setTimeout(runReveal,30);
+  var base = filter && filter !== 'all' ? PROJECTS.filter(function(p){ return p.cat === filter; }) : PROJECTS;
+  var list = base.slice().sort(function(a, b){ return WORK_ORDER.indexOf(a.id) - WORK_ORDER.indexOf(b.id); });
+  document.getElementById('workCards').innerHTML = list.map(cardHTML).join('');
+  setTimeout(runReveal, 30);
 }
-function filterWork(f,el){
-  document.querySelectorAll('#view-work .cat').forEach(function(c){c.classList.remove('active');});
-  el.classList.add('active');
+function filterWork(f, el){
+  document.querySelectorAll('#view-work .cat').forEach(function(c){ c.classList.remove('active'); });
+  if(el) el.classList.add('active');
   renderWork(f);
 }
+function goFilter(f){ go('work'); filterWork(f, document.querySelector('#view-work .cat[data-filter="' + f + '"]')); }
 
-// ===== DETAIL =====
+// ===== DÉTAIL =====
 function openDetail(id){
-  var p=PROJECTS.find(function(x){return x.id===id;});if(!p)return;
-  document.getElementById('detailHero').style.background=p.grad;
-  document.getElementById('detailHeroInner').innerHTML=p.logo;
-  document.getElementById('detailTitle').textContent=p.title;
-  document.getElementById('detailMeta').innerHTML=
-    '<div class="badge"><span class="ms">star</span>'+p.rating+'</div>'+
-    '<div class="badge"><span class="ms">sell</span>'+p.meta+'</div>'+
-    (p.promo?'<div class="badge"><span class="ms">local_fire_department</span>'+p.promo+'</div>':'');
-  document.getElementById('detailDesc').textContent=p.desc;
-  document.getElementById('detailStats').innerHTML=p.stats.map(function(s){return '<div class="detail-stat"><div class="detail-stat-v">'+s[0]+'</div><div class="detail-stat-l">'+s[1]+'</div></div>';}).join('');
-  document.getElementById('detailFeats').innerHTML=p.feats.map(function(f){return '<div class="detail-feat"><span class="ms">'+f[0]+'</span><div><div class="detail-feat-t">'+f[1]+'</div><div class="detail-feat-d">'+f[2]+'</div></div></div>';}).join('');
-  var mockup=document.getElementById('phoneMockup');
-  var iframe=document.getElementById('phoneIframe');
-  var openBtn=document.getElementById('phoneOpenBtn');
-  if(p.url){iframe.src=p.url;openBtn.href=p.url;mockup.style.display='flex';}else{iframe.src='';mockup.style.display='none';}
+  var p = byId(id); if(!p) return;
+  document.getElementById('detailHero').style.background = p.grad;
+  document.getElementById('detailHeroInner').innerHTML = p.logo;
+  document.getElementById('detailTitle').textContent = p.title;
+  document.getElementById('detailMeta').innerHTML =
+    '<div class="badge"><span class="ms">star</span>' + p.rating + '</div>' +
+    '<div class="badge"><span class="ms">sell</span>' + p.meta + '</div>' +
+    (p.promo ? '<div class="badge"><span class="ms">local_fire_department</span>' + p.promo + '</div>' : '');
+  document.getElementById('detailDesc').textContent = p.desc;
+  document.getElementById('detailStats').innerHTML = p.stats.map(function(s){ return '<div class="detail-stat"><div class="detail-stat-v">' + s[0] + '</div><div class="detail-stat-l">' + s[1] + '</div></div>'; }).join('');
+  document.getElementById('detailFeats').innerHTML = p.feats.map(function(f){ return '<div class="detail-feat"><span class="ms">' + f[0] + '</span><div><div class="detail-feat-t">' + f[1] + '</div><div class="detail-feat-d">' + f[2] + '</div></div></div>'; }).join('');
+  var mockup = document.getElementById('phoneMockup'), iframe = document.getElementById('phoneIframe'), openBtn = document.getElementById('phoneOpenBtn'), link = document.getElementById('detailLink');
+  if(p.url){ iframe.src = p.url; openBtn.href = p.url; link.href = p.url; mockup.style.display = 'flex'; link.style.display = 'inline-flex'; }
+  else { iframe.src = ''; mockup.style.display = 'none'; link.style.display = 'none'; }
   showView('detail');
-  window.scrollTo({top:0,behavior:'instant'});
+  window.scrollTo({top: 0, behavior: 'instant'});
 }
 
-// ===== NAV =====
+// ===== NAVIGATION =====
 function showView(view){
-  document.querySelectorAll('.view').forEach(function(v){v.classList.remove('active');});
-  var t=document.getElementById('view-'+view);if(t)t.classList.add('active');
-  document.querySelectorAll('[data-nav]').forEach(function(n){n.classList.toggle('active',n.getAttribute('data-nav')===view);});
+  document.querySelectorAll('.view').forEach(function(v){ v.classList.remove('active'); });
+  var t = document.getElementById('view-' + view); if(t) t.classList.add('active');
+  document.querySelectorAll('[data-nav]').forEach(function(n){ n.classList.toggle('active', n.getAttribute('data-nav') === view); });
 }
 function go(view){
   showView(view);
-  window.scrollTo({top:0,behavior:'instant'});
-  if(view==='work')renderWork('all');
-  setTimeout(runReveal,40);setTimeout(runCounters,80);
-  if(view==='stack'){setTimeout(runFocus,400);}
-  if(view==='cv'){setTimeout(function(){document.querySelectorAll('#view-cv .reveal').forEach(function(el){el.classList.add('in');});},80);}
-  var fab=document.getElementById('fabCv');
-  if(fab)fab.classList.toggle('visible',view==='home');
-
+  window.scrollTo({top: 0, behavior: 'instant'});
+  if(view === 'work') renderWork('all');
+  setTimeout(runReveal, 40); setTimeout(runCounters, 80);
+  if(view === 'stack') setTimeout(runFocus, 400);
+  var fab = document.getElementById('fabCv'); if(fab) fab.classList.toggle('visible', view === 'home');
 }
 
-// ===== REVEAL =====
-var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in');});},{threshold:0.1,rootMargin:'0px 0px -30px 0px'});
-function runReveal(){document.querySelectorAll('.view.active .reveal').forEach(function(el,i){if(!el.classList.contains('in')){el.style.transitionDelay=(Math.min(i,6)*0.05)+'s';ro.observe(el);}});}
-window.addEventListener('scroll',runReveal,{passive:true});
+// ===== APPARITIONS =====
+var ro = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) e.target.classList.add('in'); }); }, {threshold: 0.1, rootMargin: '0px 0px -30px 0px'});
+function runReveal(){ document.querySelectorAll('.view.active .reveal').forEach(function(el, i){ if(!el.classList.contains('in')){ el.style.transitionDelay = (Math.min(i, 6) * 0.05) + 's'; ro.observe(el); } }); }
+window.addEventListener('scroll', runReveal, {passive: true});
 
-// ===== COUNTERS =====
-function runCounters(){document.querySelectorAll('.view.active [data-count]').forEach(function(el){if(el.dataset.done)return;var target=parseInt(el.getAttribute('data-count'));var sfx=el.getAttribute('data-suffix')||'';var dur=1200,st=performance.now();el.dataset.done='1';function tk(now){var p=Math.min((now-st)/dur,1);var e=1-Math.pow(1-p,3);el.textContent=Math.floor(e*target).toLocaleString('fr-FR')+sfx;if(p<1)requestAnimationFrame(tk);else el.textContent=target.toLocaleString('fr-FR')+sfx;}requestAnimationFrame(tk);});}
-
-// ===== FOCUS =====
-function runFocus(){document.querySelectorAll('.view.active .focus-fill').forEach(function(el){el.style.width=el.getAttribute('data-pct')+'%';});}
-
-// ===== RADAR =====
-function drawRadar(){
-  var svg=document.getElementById('radar');if(!svg||svg.dataset.done)return;svg.dataset.done='1';
-  var cx=170,cy=150,R=108,ns='http://www.w3.org/2000/svg';
-  var axes=[{label:'Growth',val:0.92},{label:'IA',val:0.9},{label:'Build',val:0.95},{label:'SEO',val:0.88},{label:'Closing',val:0.85}];
-  var n=axes.length;
-  function pt(i,r){var a=(Math.PI*2*i/n)-Math.PI/2;return[cx+Math.cos(a)*r,cy+Math.sin(a)*r];}
-  [0.25,0.5,0.75,1].forEach(function(ring){var pts=[];for(var i=0;i<n;i++){var p=pt(i,R*ring);pts.push(p[0]+','+p[1]);}var poly=document.createElementNS(ns,'polygon');poly.setAttribute('points',pts.join(' '));poly.setAttribute('fill','none');poly.setAttribute('stroke','#e8e8e8');poly.setAttribute('stroke-width','1');svg.appendChild(poly);});
-  for(var i=0;i<n;i++){var p=pt(i,R);var ln=document.createElementNS(ns,'line');ln.setAttribute('x1',cx);ln.setAttribute('y1',cy);ln.setAttribute('x2',p[0]);ln.setAttribute('y2',p[1]);ln.setAttribute('stroke','#e8e8e8');ln.setAttribute('stroke-width','1');svg.appendChild(ln);var lp=pt(i,R+22);var tx=document.createElementNS(ns,'text');tx.setAttribute('x',lp[0]);tx.setAttribute('y',lp[1]);tx.setAttribute('text-anchor','middle');tx.setAttribute('dominant-baseline','middle');tx.setAttribute('font-size','10');tx.setAttribute('font-weight','700');tx.setAttribute('font-family','Plus Jakarta Sans,sans-serif');tx.setAttribute('fill','#757575');tx.setAttribute('letter-spacing','0.05em');tx.textContent=axes[i].label.toUpperCase();svg.appendChild(tx);}
-  var dataPts=[];for(var i=0;i<n;i++){dataPts.push(pt(i,R*axes[i].val));}
-  var poly=document.createElementNS(ns,'polygon');var center=[];for(var i=0;i<n;i++)center.push(cx+','+cy);poly.setAttribute('points',center.join(' '));poly.setAttribute('fill','rgba(6,193,103,0.18)');poly.setAttribute('stroke','#06c167');poly.setAttribute('stroke-width','2.5');poly.setAttribute('stroke-linejoin','round');svg.appendChild(poly);
-  var st=performance.now(),dur=950;
-  function anim(now){var pr=Math.min((now-st)/dur,1);var e=1-Math.pow(1-pr,3);var pts=dataPts.map(function(p){return(cx+(p[0]-cx)*e)+','+(cy+(p[1]-cy)*e);});poly.setAttribute('points',pts.join(' '));if(pr<1)requestAnimationFrame(anim);}
-  requestAnimationFrame(anim);
-  setTimeout(function(){dataPts.forEach(function(p){var c=document.createElementNS(ns,'circle');c.setAttribute('cx',p[0]);c.setAttribute('cy',p[1]);c.setAttribute('r','3.5');c.setAttribute('fill','#06c167');svg.appendChild(c);});},950);
-}
+// ===== COMPTEURS =====
+function runCounters(){ document.querySelectorAll('.view.active [data-count]').forEach(function(el){ if(el.dataset.done) return; var target = parseInt(el.getAttribute('data-count')); var sfx = el.getAttribute('data-suffix') || ''; var dur = 1200, st = performance.now(); el.dataset.done = '1'; function tk(now){ var p = Math.min((now - st) / dur, 1); var e = 1 - Math.pow(1 - p, 3); el.textContent = Math.floor(e * target).toLocaleString('fr-FR') + sfx; if(p < 1) requestAnimationFrame(tk); else el.textContent = target.toLocaleString('fr-FR') + sfx; } requestAnimationFrame(tk); }); }
+function runFocus(){ document.querySelectorAll('.view.active .focus-fill').forEach(function(el){ el.style.width = el.getAttribute('data-pct') + '%'; }); }
 
 // ===== ONBOARDING =====
-var obCurrent=1;
+var obCurrent = 1;
 function obNext(n){
-  var cur=document.getElementById('ob-'+obCurrent);
-  cur.classList.remove('active');
-  cur.classList.add('out');
-  setTimeout(function(){cur.classList.remove('out');},500);
-  obCurrent=n;
-  document.getElementById('ob-'+n).classList.add('active');
-  document.querySelectorAll('.ob-dot').forEach(function(d,i){d.classList.toggle('active',i===n-1);});
+  var cur = document.getElementById('ob-' + obCurrent);
+  cur.classList.remove('active'); cur.classList.add('out');
+  setTimeout(function(){ cur.classList.remove('out'); }, 500);
+  obCurrent = n;
+  document.getElementById('ob-' + n).classList.add('active');
 }
-function obFinish(){
+function obEnd(view){
   document.getElementById('splash').classList.add('done');
   document.getElementById('app').classList.add('ready');
-  setTimeout(function(){document.getElementById('splash').style.display='none';},600);
-  setTimeout(function(){runReveal();runCounters();},400);
-  go('home');
+  setTimeout(function(){ document.getElementById('splash').style.display = 'none'; }, 600);
+  setTimeout(function(){ runReveal(); runCounters(); }, 400);
+  go(view);
 }
-function obFinishCv(){
-  document.getElementById('splash').classList.add('done');
-  document.getElementById('app').classList.add('ready');
-  setTimeout(function(){document.getElementById('splash').style.display='none';},600);
-  setTimeout(function(){runReveal();runCounters();},400);
-  go('cv');
-}
+function obFinish(){ obEnd('home'); }
+function obFinishCv(){ obEnd('cv'); }
 
 // ===== INIT =====
+applyCo();
+renderStack();
+renderCv();
 renderHome();
-renderSkills();
 </script>
 
 </body>
